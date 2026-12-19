@@ -38,3 +38,8 @@ watching, and a dedicated server.
 - `Contents/mods/ChairBarricade/mod.info` + `media/` the original Build 41 version, unchanged, so B41 players aren't broken.
 - `tools/sprite_pipeline/` regenerates every wedged tile from the vanilla game files (see its README).
 - `legacy/` the old B42 attempt, for reference only.
+
+## Credits
+- Mod icon: door and chair emoji from [Noto Emoji](https://github.com/googlefonts/noto-emoji) by Google
+  (image resources under the Apache License 2.0).
+- Wedged chair tiles are generated from Project Zomboid's own chair sprites by `tools/sprite_pipeline/`.
