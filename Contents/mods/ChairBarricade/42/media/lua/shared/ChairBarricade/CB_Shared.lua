@@ -40,8 +40,14 @@ function CB.isGarageDoor(door)
     return instanceof(door, "IsoDoor") and IsoDoor.getGarageDoorIndex(door) ~= -1
 end
 
+-- Read our modData without creating an empty table on every object we look at (those get saved).
+function CB.data(o)
+    if o and o:hasModData() then return o:getModData()[CB.KEY] end
+    return nil
+end
+
 function CB.doorState(door)
-    return door and door:getModData()[CB.KEY] or nil
+    return CB.data(door)
 end
 
 function CB.findDoorAt(x, y, z)
@@ -67,6 +73,36 @@ function CB.placement(door, character)
     end
     if character:getX() >= x then return x, y, z, "W" end
     return x - 1, y, z, "E"
+end
+
+-- True if this door (or its double-door partner) is held shut by a chair that is still there.
+function CB.isWedged(door)
+    if not CB.isDoor(door) then return false end
+    local doors = { door }
+    if buildUtil and buildUtil.getDoubleDoorObjects then
+        for _, o in ipairs(buildUtil.getDoubleDoorObjects(door)) do doors[#doors + 1] = o end
+    end
+    for _, d in ipairs(doors) do
+        local st = CB.doorState(d)
+        if st and CB.wedgeOn(getCell():getGridSquare(st.x, st.y, st.z)) then return true end
+    end
+    return false
+end
+
+-- Squares the player can stand on to wedge from their side: behind and beside the chair's square,
+-- never across the door (vanilla's finder treats an open door as passable).
+local BEHIND = { N = { 0, 1 }, S = { 0, -1 }, W = { 1, 0 }, E = { -1, 0 } }
+function CB.standSquares(chairSq, edge)
+    local x, y, z = chairSq:getX(), chairSq:getY(), chairSq:getZ()
+    local bx, by = BEHIND[edge][1], BEHIND[edge][2]
+    local sx, sy = by ~= 0 and 1 or 0, bx ~= 0 and 1 or 0       -- sideways axis
+    local cand = { { bx, by }, { bx + sx, by + sy }, { bx - sx, by - sy }, { sx, sy }, { -sx, -sy } }
+    local out = {}
+    for _, d in ipairs(cand) do
+        local sq = getCell():getGridSquare(x + d[1], y + d[2], z)
+        if sq and sq:isFree(false) and AdjacentFreeTileFinder.privTrySquareForWalls(chairSq, sq) then out[#out + 1] = sq end
+    end
+    return out
 end
 
 -- Chairs -----------------------------------------------------------------
@@ -104,7 +140,7 @@ function CB.wedgeOn(sq)
     local objs = sq:getObjects()
     for i = 0, objs:size() - 1 do
         local o = objs:get(i)
-        if o and o:getName() == CB.OBJ_NAME and o:getModData()[CB.KEY] then return o end
+        if o and o:getName() == CB.OBJ_NAME and CB.data(o) then return o end
     end
     return nil
 end
@@ -135,7 +171,7 @@ function CB.canWedge(character, door, item)
 end
 
 function CB.canRemove(character, chair)
-    if not chair or chair:getObjectIndex() == -1 or not chair:getModData()[CB.KEY] then return false, "Nothing to remove" end
+    if not chair or chair:getObjectIndex() == -1 or not CB.data(chair) then return false, "Nothing to remove" end
     local sq, here = chair:getSquare(), character:getCurrentSquare()
     if not sq or not here or sq:getZ() ~= here:getZ() then return false, "Too far" end
     if math.abs(sq:getX() - here:getX()) > 1 or math.abs(sq:getY() - here:getY()) > 1 then return false, "Too far" end
@@ -167,6 +203,7 @@ function CB.applyWedge(character, door, item)
 
     local inv = character:getInventory()
     local cond = item:getCondition()
+    if character:isEquipped(item) then character:removeFromHands(item) end
     inv:Remove(item)
     sendRemoveItemFromContainer(inv, item)
 
@@ -192,11 +229,28 @@ function CB.applyWedge(character, door, item)
     return true
 end
 
+-- Give the door back its health, lock state and CustomLock. Safe to call twice.
+function CB.releaseDoor(cst)
+    local door = cst and CB.findDoorAt(cst.dx, cst.dy, cst.dz)
+    if not door then return nil end
+    local md = door:getModData()
+    local st = md[CB.KEY]
+    local hp = math.max(1, math.floor(door:getHealth() / (st.mult or 1)))
+    if instanceof(door, "IsoThumpable") and st.max0 then door:setMaxHealth(st.max0) end
+    door:setHealth(math.min(hp, st.max0 or hp))
+    if not st.wasLocked then setLocked(door, false) end
+    md.CustomLock = st.hadCustomLock or nil
+    md[CB.KEY] = nil
+    door:transmitModData()
+    return door
+end
+
 function CB.applyRemove(character, chair)
     local ok, why = CB.canRemove(character, chair)
     if not ok then CB.log("remove refused:", why); return false end
     local cst = chair:getModData()[CB.KEY]
     local sq = chair:getSquare()
+    local door = CB.releaseDoor(cst)             -- door first, so the removal hook finds nothing left to do
     if isServer() then sq:transmitRemoveItemFromSquare(chair) else sq:RemoveTileObject(chair) end
 
     local inv = character:getInventory()
@@ -209,17 +263,7 @@ function CB.applyRemove(character, chair)
         CB.log("ERROR could not recreate chair item", cst.chair)
     end
 
-    local door = CB.findDoorAt(cst.dx, cst.dy, cst.dz)
     if door then
-        local md = door:getModData()
-        local st = md[CB.KEY]
-        local hp = math.max(1, math.floor(door:getHealth() / (st.mult or 1)))
-        if instanceof(door, "IsoThumpable") and st.max0 then door:setMaxHealth(st.max0) end
-        door:setHealth(math.min(hp, st.max0 or hp))
-        if not st.wasLocked then setLocked(door, false) end
-        md.CustomLock = st.hadCustomLock or nil
-        md[CB.KEY] = nil
-        door:transmitModData()
         CB.log("removed chair", cst.chair, "door hp ->", door:getHealth(), "locked", tostring(door:isLockedByKey()))
     else
         CB.log("removed chair", cst.chair, "(door no longer there)")

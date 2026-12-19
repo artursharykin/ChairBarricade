@@ -7,13 +7,21 @@ local CB = ChairBarricade
 
 local function onWedge(worldobjects, playerNum, door, item)
     local p = getSpecificPlayer(playerNum)
-    local x, y, z = CB.placement(door, p)
+    local x, y, z, edge = CB.placement(door, p)
     local sq = x and getCell():getGridSquare(x, y, z)
     if not sq then return end
-    -- stand next to the chair's square on this side of the door, never on it
-    if luautils.walkAdj(p, sq, false, { sq }) then
-        ISTimedActionQueue.add(CB_WedgeChairAction:new(p, door, item))
+    -- stand behind or beside the chair's square on THIS side of the door, never on it
+    local spots = CB.standSquares(sq, edge)
+    if #spots == 0 then return end
+    local here, best, bestD = p:getCurrentSquare(), nil, math.huge
+    for _, s in ipairs(spots) do
+        if s == here then best = s; bestD = -1; break end
+        local d = s:DistToProper(p)
+        if d < bestD then best, bestD = s, d end
     end
+    ISTimedActionQueue.clear(p)
+    if best ~= here then ISTimedActionQueue.add(ISWalkToTimedAction:new(p, best)) end
+    ISTimedActionQueue.add(CB_WedgeChairAction:new(p, door, item))
 end
 
 local function onRemove(worldobjects, playerNum, chair)
@@ -39,7 +47,7 @@ local function onFill(playerNum, context, worldobjects, test)
     local door, chair = nil, nil
     for _, o in ipairs(worldobjects) do
         if not door and CB.isDoor(o) then door = o end
-        if not chair and o:getName() == CB.OBJ_NAME and o:getModData()[CB.KEY] then chair = o end
+        if not chair and o:getName() == CB.OBJ_NAME and CB.data(o) then chair = o end
     end
     if door and not chair then
         local st = CB.doorState(door)

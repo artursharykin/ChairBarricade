@@ -16,6 +16,11 @@ Sandbox: `ChairBarricade.DoorHealthMultiplier` (default 5.0, range 1.0 to 10.0).
 - **Garage doors and truck doors** (tiles with the `GarageDoor` property, all 84 of them). The option shows greyed out.
 - Doors that are already wedged, and spots where something or someone is already standing on the chair's tile.
 
+## Rules while a chair is wedged
+- Nobody can lock or unlock the door, **even with its key** (vanilla lets key holders bypass `CustomLock`; the mod closes that).
+- If the chair disappears any other way (sledgehammer, fire, admin), the door is released: lock state and health restored.
+- If the door is destroyed, the chair stays; removing it then just returns the chair.
+
 ## How it looks
 - 44 single-tile chair types × 4 door placements = 176 custom tiles (3 tilesets in `ChairBarricade.pack`), each with a depth map,
   collision (`solidtrans`) and, where vanilla has it, tilted collision geometry.
