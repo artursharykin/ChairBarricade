@@ -1,30 +1,35 @@
-# Chair Barricade Mod for Project Zomboid
+# Charricade
 
-![Steam Subscribers](https://img.shields.io/steam/subscriptions/3404288341?style=for-the-badge&color=blue&logo=steam&label=Workshop%20Subs) ![Steam Favorites](https://img.shields.io/steam/favorites/3404288341?style=for-the-badge&color=blue&logo=steam&label=Favorites)
+Project Zomboid mod (Build 42.23+): wedge a chair under a door handle to lock the door and multiply its health.
+Workshop item 3404288341, mod ID `ChairBarricade` (kept from the original "ChairBarricade" release so saves and servers keep working).
 
-## Description
-A simple mod that adds the ability to fortify doors by propping chairs against them. When a chair is used to barricade a door, it increases the door's health by an adjustable amount and creates a physical barrier that prevents movement through the barricaded side.
+## Use
+1. Pick up a chair (vanilla furniture pickup; the item keeps the exact chair).
+2. Right-click a closed door → **Wedge Chair Under Handle**. The chair goes on your side of the door.
+3. Right-click the wedged chair → **Remove Wedged Chair** to get the same chair back; lock state and health are restored.
 
-## Features
-- Use any chair to barricade doors
-- Increases door health by an adjustable amount
-- Select door health multiplier in Sandbox settings
-- Creates physical barrier with placed chair
-- Door becomes locked from both sides
-- Visual feedback with chair prop against door
+Sandbox: `ChairBarricade.DoorHealthMultiplier` (default 5.0, range 1.0 to 10.0).
 
-## Technical Notes
-- Due to Project Zomboid's furniture system limitations, all barricade chairs are rendered as the standard wooden chair with green seat (furniture_seating_indoor_01_56-59), regardless of the chair type used
-- Interior doors that cannot be locked by default in the base game cannot be barricaded
-- Chair placement is determined by player position relative to the door
-- Uses IsoThumpable for chair object to ensure proper collision
-- Compatible with Build 41 & 42
+## What CAN'T be wedged (by design, not a bug)
+- **Multi-tile seats: 36 vanilla tiles.** Benches, couches, waiting-room seats, patient chairs, dentist chairs and any other
+  seat whose tiles carry `SpriteGridPos` (it spans 2+ tiles). These never show the wedge option.
+- **Garage doors and truck doors** (tiles with the `GarageDoor` property, all 84 of them). The option shows greyed out.
+- Doors that are already wedged, and spots where something or someone is already standing on the chair's tile.
 
-## Known Issues
-- Some interior doors cannot be barricaded due to being "unlockable" in the base game
-- Chair sprite is always the same regardless of input chair type
-- Currently no way to remove chair barricades (planned for future update)
+## How it looks
+- 44 single-tile chair types × 4 door placements = 176 custom tiles (3 tilesets in `ChairBarricade.pack`), each with a depth map,
+  collision (`solidtrans`) and, where vanilla has it, tilted collision geometry.
+- Upright chairs tilt 25° (your side of the door) or 15° (far side). Armchairs, rockers, theatre seats, the office chair and
+  other bulky seats are pushed flush against the door instead.
 
-## Installation
-1. Subscribe to the mod on Steam Workshop, or
-2. Download and extract the mod to your Project Zomboid mods folder
+## Multiplayer
+Wedging and removal are timed actions whose `complete()` runs on the server (B42 pattern), which removes the item, places the
+chair, locks the door (`setLockedByKey` + `syncIsoObject`, vanilla `CustomLock` flag) and scales its health. State is plain
+values in modData (door and chair), never live objects. Tested: singleplayer and hosted game. Not yet tested: a second client
+watching, and a dedicated server.
+
+## Layout
+- `Contents/mods/ChairBarricade/42/` Build 42 version (this rewrite). `common/` shared folder (required by B42).
+- `Contents/mods/ChairBarricade/mod.info` + `media/` the original Build 41 version, unchanged, so B41 players aren't broken.
+- `tools/sprite_pipeline/` regenerates every wedged tile from the vanilla game files (see its README).
+- `legacy/` the old B42 attempt, for reference only.

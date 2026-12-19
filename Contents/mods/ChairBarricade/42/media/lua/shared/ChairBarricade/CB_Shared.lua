@@ -33,7 +33,10 @@ function CB.isDoor(o)
     return instanceof(o, "IsoThumpable") and o:isDoor()
 end
 
+-- Big garage doors (and truck doors) are never wedgeable: every such tile carries the GarageDoor property.
 function CB.isGarageDoor(door)
+    local props = door:getProperties()
+    if props and props:has("GarageDoor") then return true end
     return instanceof(door, "IsoDoor") and IsoDoor.getGarageDoorIndex(door) ~= -1
 end
 
