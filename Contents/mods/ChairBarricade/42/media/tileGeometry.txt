@@ -1,0 +1,113 @@
+tileGeometry
+{
+    VERSION = 2,
+
+    tileset
+    {
+        name = chairbarricade_tilted_01,
+
+        /* chairbarricade_tilted_01_0 */
+        tile
+        {
+            xy = 0x0,
+
+            box
+            {
+                translate = 215x3979x57,
+                rotate = -250000x0x0,
+                min = -2393x0x-2460,
+                max = 2393x1172x2460,
+            }
+
+            box
+            {
+                translate = 506x4471x-2375,
+                rotate = -250000x0x0,
+                min = -2325x0x-497,
+                max = 2325x4198x497,
+            }
+
+            box
+            {
+                translate = 2302x134x-278,
+                rotate = -250000x0x0,
+                min = -306x0x-318,
+                max = 306x3352x318,
+            }
+
+            box
+            {
+                translate = -1702x1914x3538,
+                rotate = -250000x0x0,
+                min = -237x0x-173,
+                max = 237x3347x173,
+            }
+
+            box
+            {
+                translate = 2319x1909x3528,
+                rotate = -250000x0x0,
+                min = -308x0x-184,
+                max = 308x3347x184,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_1 */
+        tile
+        {
+            xy = 1x0,
+
+            box
+            {
+                translate = 284x4047x129,
+                rotate = 0x0x250000,
+                min = -2460x0x-2393,
+                max = 2460x1172x2393,
+            }
+
+            box
+            {
+                translate = -2375x4433x329,
+                rotate = 0x0x250000,
+                min = -497x0x-2325,
+                max = 497x4198x2325,
+            }
+
+            box
+            {
+                translate = -196x134x2185,
+                rotate = 0x0x250000,
+                min = -318x0x-306,
+                max = 318x3662x306,
+            }
+
+            box
+            {
+                translate = 3689x1946x2274,
+                rotate = 0x0x250000,
+                min = -264x0x-237,
+                max = 264x3662x237,
+            }
+
+            box
+            {
+                translate = 3823x2008x-1507,
+                rotate = 0x0x250000,
+                min = -264x0x-238,
+                max = 264x3662x238,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+    }
+}

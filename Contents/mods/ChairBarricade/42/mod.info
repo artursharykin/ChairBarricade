@@ -5,3 +5,5 @@ poster=poster.png
 authors=wsnekk
 modversion=42-1.0.0
 versionMin=42.23.0
+pack=ChairBarricade
+tiledef=ChairBarricade 1850
