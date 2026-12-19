@@ -1,0 +1,5 @@
+{
+    "Sandbox_ChairBarricade": "Chair Barricade",
+    "Sandbox_ChairBarricade_DoorHealthMultiplier": "Door health multiplier",
+    "Sandbox_ChairBarricade_DoorHealthMultiplier_tooltip": "How much stronger a door gets while a chair is wedged under it. 1.0 = no change, 5.0 = five times the health."
+}
