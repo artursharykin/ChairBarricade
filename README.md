@@ -1,6 +1,6 @@
 # Chairricade
 
-Project Zomboid mod (Build 42.23+): wedge a chair under a door handle to lock the door and multiply its health.
+Project Zomboid mod (Build 42.23+, Build 42 only): wedge a chair under a door handle to lock the door and multiply its health.
 Workshop item 3404288341, mod ID `ChairBarricade` (kept from the original "ChairBarricade" release so saves and servers keep working).
 
 ## Use
@@ -35,7 +35,6 @@ watching, and a dedicated server.
 
 ## Layout
 - `Contents/mods/ChairBarricade/42/` Build 42 version (this rewrite). `common/` shared folder (required by B42).
-- `Contents/mods/ChairBarricade/mod.info` + `media/` the original Build 41 version, unchanged, so B41 players aren't broken.
 - `tools/sprite_pipeline/` regenerates every wedged tile from the vanilla game files (see its README).
 - `legacy/` the old B42 attempt, for reference only.
 
