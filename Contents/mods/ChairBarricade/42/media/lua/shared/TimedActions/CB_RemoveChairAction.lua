@@ -1,7 +1,6 @@
 require "TimedActions/ISBaseTimedAction"
 require "ChairBarricade/CB_Shared"
 
--- Pull a wedged chair back out: chair returns to inventory, door gets its lock state and health back.
 CB_RemoveChairAction = ISBaseTimedAction:derive("CB_RemoveChairAction")
 
 function CB_RemoveChairAction:isValid()

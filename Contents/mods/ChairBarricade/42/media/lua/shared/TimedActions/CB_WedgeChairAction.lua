@@ -1,8 +1,6 @@
 require "TimedActions/ISBaseTimedAction"
 require "ChairBarricade/CB_Shared"
 
--- Wedge a chair from the inventory under a door handle. complete() runs on the server in MP.
--- B42 rebuilds this action server-side from new()'s parameter names: keep o.<param> = <param>.
 CB_WedgeChairAction = ISBaseTimedAction:derive("CB_WedgeChairAction")
 
 function CB_WedgeChairAction:isValid()

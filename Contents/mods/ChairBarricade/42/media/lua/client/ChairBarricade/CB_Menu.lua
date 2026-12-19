@@ -2,7 +2,6 @@ require "ChairBarricade/CB_Shared"
 require "TimedActions/CB_WedgeChairAction"
 require "TimedActions/CB_RemoveChairAction"
 
--- Right-click menu: wedge a chair under a door, or take a wedged chair back.
 local CB = ChairBarricade
 
 local function onWedge(worldobjects, playerNum, door, item)
@@ -10,7 +9,7 @@ local function onWedge(worldobjects, playerNum, door, item)
     local x, y, z, edge = CB.placement(door, p)
     local sq = x and getCell():getGridSquare(x, y, z)
     if not sq then return end
-    -- stand behind or beside the chair's square on THIS side of the door, never on it
+
     local spots = CB.standSquares(sq, edge)
     if #spots == 0 then return end
     local here, best, bestD = p:getCurrentSquare(), nil, math.huge
