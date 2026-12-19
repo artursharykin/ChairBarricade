@@ -1,7 +1,7 @@
 version=1
 id=3404288341
-title=Charricade
-description=[h1]Charricade[/h1]
+title=Chairricade
+description=[h1]Chairricade[/h1]
 description=Wedge a chair under a door handle. The door locks, and it takes [b]5x[/b] the punishment before it breaks (tunable).
 description=
 description=[h2]How to use[/h2]

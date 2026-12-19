@@ -1,4 +1,4 @@
-# Charricade
+# Chairricade
 
 Project Zomboid mod (Build 42.23+): wedge a chair under a door handle to lock the door and multiply its health.
 Workshop item 3404288341, mod ID `ChairBarricade` (kept from the original "ChairBarricade" release so saves and servers keep working).
@@ -43,3 +43,6 @@ watching, and a dedicated server.
 - Mod icon: door and chair emoji from [Noto Emoji](https://github.com/googlefonts/noto-emoji) by Google
   (image resources under the Apache License 2.0).
 - Wedged chair tiles are generated from Project Zomboid's own chair sprites by `tools/sprite_pipeline/`.
+
+## Cover art
+Cover art by Aiden (`art/Chairricade.png`).
