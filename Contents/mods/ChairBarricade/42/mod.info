@@ -2,6 +2,7 @@ name=Charricade
 id=ChairBarricade
 description=Wedge a chair under a door handle: the door locks and gets much tougher. Every vanilla chair has its own wedged look, on both sides of the door. Multiplayer-ready.
 poster=poster.png
+icon=icon.png
 authors=wsnekk
 modversion=42-2.0.0
 versionMin=42.23.0

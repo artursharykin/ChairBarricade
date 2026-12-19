@@ -1,6 +1,6 @@
 -- ChairBarricade shared logic. Loaded on clients and the server.
 -- State lives only in modData as plain values (never live Java objects), so saves and MP sync stay safe.
---   door modData[CB.KEY]  = { x, y, z (chair square), chair, mult, h0, max0, wasLocked, hadCustomLock }
+--   door modData[CB.KEY]  = { x, y, z (chair square), chair, mult, h0, h1, max0, wasLocked, hadCustomLock }
 --   chair modData[CB.KEY] = { chair (original sprite), cond, dx, dy, dz (door square), edge }
 require "ChairBarricade/CB_ChairData"
 
@@ -219,6 +219,7 @@ function CB.applyWedge(character, door, item)
                  wasLocked = door:isLockedByKey() and true or false, hadCustomLock = md.CustomLock and true or false }
     if instanceof(door, "IsoThumpable") then door:setMaxHealth(math.floor(st.max0 * mult)) end
     door:setHealth(math.floor(st.h0 * mult))
+    st.h1 = door:getHealth()                     -- health right after wedging
     setLocked(door, true)
     md[CB.KEY] = st
     md.CustomLock = true
@@ -235,7 +236,9 @@ function CB.releaseDoor(cst)
     if not door then return nil end
     local md = door:getModData()
     local st = md[CB.KEY]
-    local hp = math.max(1, math.floor(door:getHealth() / (st.mult or 1)))
+    -- undamaged since wedging: exact old health back; damaged: scale down. Never above the pre-wedge health.
+    local cur = door:getHealth()
+    local hp = (st.h1 and cur >= st.h1) and st.h0 or math.min(st.h0, math.max(1, math.floor(cur / (st.mult or 1) + 0.5)))
     if instanceof(door, "IsoThumpable") and st.max0 then door:setMaxHealth(st.max0) end
     door:setHealth(math.min(hp, st.max0 or hp))
     if not st.wasLocked then setLocked(door, false) end
