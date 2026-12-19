@@ -1,0 +1,5 @@
+version=1
+title=Chair Barricade
+description=Wedge a chair under a door handle to lock and reinforce it.
+tags=Build 42;Misc
+visibility=private
