@@ -10,6 +10,12 @@ EDGES = ['N', 'W', 'S', 'E']; SGN = {'N': -1, 'S': 1, 'W': -1, 'E': 1}; K = {'N'
 THETA = {'N': 25.0, 'W': 25.0, 'S': 15.0, 'E': 15.0}
 BULKY = ('Comfy', 'Lazy', 'Rattan', 'Victorian', 'Rocking', 'Theatre', 'Fancy White', 'Black Fancy', 'Modern White', 'Yellow Modern', 'Light Blue', 'Makeshift', 'Salon', 'Office')
 FLUSH_FAR = ('Folding', "Pile o' Crepe", 'Plastic Chair')   # far-side tilt doesn't reconstruct well for these
+# near-side hidden-leg fill, chosen by eye per chair/edge (fill restores the leg hidden behind a front leg)
+FILL_NEAR = {('Poor quality Chair', 'N'), ('Poor quality Chair', 'W'), ('Exceptionally crafted Chair', 'N'), ('Exceptionally crafted Chair', 'W'),
+             ('Green Dinner Chair', 'N'), ('Green Dinner Chair', 'W'), ('Dark Wooden Chair', 'N'), ('Dark Wooden Chair', 'W'),
+             ('Wooden Chair', 'N'), ('Wooden Chair', 'W'), ('Red Wooden Chair', 'N'), ('White Wooden Chair', 'N'),
+             ('Fancy Wooden Chair', 'N'), ("Pile o' Crepe Chair", 'N')}
+def fill_for(name, edge): return True if edge in ('S', 'E') else (name, edge) in FILL_NEAR
 def mode_of(name, edge='N'):
     if any(k in name for k in BULKY): return 'flush'
     if edge in ('S', 'E') and any(name == k + ' Chair' or name.startswith(k) for k in FLUSH_FAR): return 'flush'
@@ -42,7 +48,7 @@ for gi, g in enumerate(groups):
                 results[key] = dict(group=gi, edge=edge, src=sprite, mode='flush', shift=info['shift'], geo=bool(boxes))
                 json.dump(results, open(OUT + 'results.json', 'w'), indent=1); continue
             # pivot from the sprite (door-side face of the back legs)
-            P, _, _ = cloud(*views[face]); dx, dy = DIRS[edge]
+            P, _, _, _ = cloud(*views[face]); dx, dy = DIRS[edge]
             sd = P[:, 0]*dx + P[:, 1]*dy; piv = float(np.percentile(sd[P[:, 2] < 0.12], 99))
             boxes, props = parse_tile(geo_txt, ts, int(i)); geo = None; shift = None
             if boxes:
@@ -51,7 +57,7 @@ for gi, g in enumerate(groups):
                     geo = (tb, props); shift = SGN[edge]*gshift/1e4
                 except AssertionError as e:
                     geo = None
-            img, dep, info = render(views, edge, THETA[edge], shift=shift, pivot=piv)
+            img, dep, info = render(views, edge, THETA[edge], shift=shift, pivot=piv, fill=fill_for(g['name'], edge))
             img.save(OUT + f'spr_{tile}.png'); dep.save(OUT + f'dep_{tile}.png')
             if geo: open(OUT + f'geo_{tile}.txt', 'w').write(emit(f'chairbarricade_tilted_01_{tile}', (tile % 8, tile // 8), geo[0], geo[1]))
             results[key] = dict(group=gi, edge=edge, src=sprite, mode='tilt', theta=THETA[edge], pivot=round(piv, 3), shift=round(info['shift'], 3), geo=bool(geo), reg=info['reg'])
