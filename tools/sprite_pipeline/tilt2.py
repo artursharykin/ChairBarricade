@@ -2,12 +2,15 @@ import numpy as np, math
 from PIL import Image, ImageFilter
 from tilt import A, B, C, CX, CY, ZPX, to_world, to_screen
 SS = 4
+
+def read_depth(path):
+    im = Image.open(path).convert('RGBA'); a = np.array(im).astype(np.float32)
+    return np.where(a[..., 3] > 0, a[..., 0], np.nan)
 DIRS = {'N': (0,-1), 'S': (0,1), 'W': (-1,0), 'E': (1,0)}
 
 def load_fixed(spr, dep):
     s = np.array(Image.open(spr).convert('RGBA')).astype(np.float32)
-    d = np.array(Image.open(dep)).astype(np.float32)
-    D = np.where(d > 0, 256 - d, np.nan)
+    D = read_depth(dep)
     H, W = D.shape; yy, xx = np.mgrid[0:H, 0:W]
     # repair: opaque pixels whose reconstruction lands off the chair footprint -> extrapolate down the post above
     x, y, z = to_world(xx+0.5, yy+0.5, D)
@@ -16,6 +19,32 @@ def load_fixed(spr, dep):
         for c in np.nonzero(bad[r])[0]:
             if not np.isnan(D[r-1, c]) and not bad[r-1, c]: D[r, c] = D[r-1, c] + B; bad[r, c] = False
     D[bad] = np.nan
+    # silhouette edges: vanilla depth maps are ~1px off the art, so edge pixels can carry floor depth.
+    # An opaque edge pixel whose height disagrees with its neighbours' median takes the median depth.
+    from scipy import ndimage as _nd
+    op_all = (s[..., 3] >= 100) & ~np.isnan(D)
+    edge = op_all & ~_nd.binary_erosion(op_all, np.ones((3, 3)))
+    for _ in range(2):
+        zz = to_world(xx + 0.5, yy + 0.5, D)[2]
+        Dn = np.where(op_all, D, np.nan)
+        med = _nd.generic_filter(Dn, np.nanmedian, size=3, mode='constant', cval=np.nan)
+        zm = to_world(xx + 0.5, yy + 0.5, med)[2]
+        fix = edge & ~np.isnan(med) & (np.abs(zz - zm) > 0.06)
+        D[fix] = med[fix]
+    # leg bottoms: inside a narrow opaque run (a leg), depth must keep following the vertical post,
+    # not drop to floor depth near the ground (that leaves "hooks" when the chair tips)
+    op = s[..., 3] >= 160
+    x, y, z = to_world(xx + 0.5, yy + 0.5, D)
+    for r in range(1, H):
+        row = op[r]
+        if not row.any(): continue
+        # run widths along this row
+        edges = np.diff(np.r_[0, row.astype(int), 0]); starts = np.nonzero(edges == 1)[0]; ends = np.nonzero(edges == -1)[0]
+        for a, b in zip(starts, ends):
+            for c in range(a, b):
+                if op[r-1, c] and not np.isnan(D[r-1, c]) and not np.isnan(D[r, c]) and 0.03 <= z[r-1, c] < 0.35 and z[r, c] < 0.06 and z[r, c] < z[r-1, c] - 0.02:
+                    D[r, c] = D[r-1, c] + B
+                    z[r, c] = to_world(c + 0.5, r + 0.5, D[r, c])[2]
     return s, D
 
 def tilt(spr, dep, door, theta_deg, gap=0.46, shadow_alpha=0.30):

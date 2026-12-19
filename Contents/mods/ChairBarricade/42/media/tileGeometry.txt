@@ -13,7 +13,2813 @@ tileGeometry
 
             box
             {
-                translate = 215x3979x57,
+                translate = 94x0x-1137,
+                rotate = 0x0x0,
+                min = -3833x0x-2896,
+                max = 3833x1033x2896,
+            }
+
+            box
+            {
+                translate = 170x1036x-2125,
+                rotate = 0x0x0,
+                min = -4049x0x-2597,
+                max = 4049x1033x2597,
+            }
+
+            box
+            {
+                translate = -903x2066x-2434,
+                rotate = 0x0x0,
+                min = -4103x0x-2896,
+                max = 4103x1033x2896,
+            }
+
+            box
+            {
+                translate = -358x0x-4599,
+                rotate = 0x0x0,
+                min = -3298x0x-352,
+                max = 3298x6366x352,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_1 */
+        tile
+        {
+            xy = 1x0,
+
+            box
+            {
+                translate = -576x0x198,
+                rotate = 1799854x899802x-1799854,
+                min = -3833x0x-2896,
+                max = 3833x1033x2896,
+            }
+
+            box
+            {
+                translate = -1585x1036x44,
+                rotate = 1799854x899802x-1799854,
+                min = -4049x0x-2597,
+                max = 4049x1033x2597,
+            }
+
+            box
+            {
+                translate = -1768x2066x-716,
+                rotate = 1799854x899802x-1799854,
+                min = -4103x0x-2896,
+                max = 4103x1033x2896,
+            }
+
+            box
+            {
+                translate = -4308x0x-509,
+                rotate = 1799854x899802x-1799854,
+                min = -3298x0x-352,
+                max = 3298x6213x352,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_2 */
+        tile
+        {
+            xy = 2x0,
+
+            box
+            {
+                translate = 198x0x1326,
+                rotate = -1800000x-197x-1800000,
+                min = -3833x0x-2896,
+                max = 3833x1033x2896,
+            }
+
+            box
+            {
+                translate = 44x1036x286,
+                rotate = -1800000x-197x-1800000,
+                min = -4049x0x-2597,
+                max = 4049x1033x2597,
+            }
+
+            box
+            {
+                translate = -709x2066x355,
+                rotate = -1800000x-197x-1800000,
+                min = -4103x0x-2896,
+                max = 4103x1033x2896,
+            }
+
+            box
+            {
+                translate = 29x0x4602,
+                rotate = -1800000x-197x-1800000,
+                min = -3298x0x-352,
+                max = 3298x7011x352,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_3 */
+        tile
+        {
+            xy = 3x0,
+
+            box
+            {
+                translate = 1326x0x94,
+                rotate = 0x-899802x0,
+                min = -3833x0x-2896,
+                max = 3833x1033x2896,
+            }
+
+            box
+            {
+                translate = 286x1036x-122,
+                rotate = 0x-899802x0,
+                min = -4049x0x-2597,
+                max = 4049x1033x2597,
+            }
+
+            box
+            {
+                translate = 355x2066x-902,
+                rotate = 0x-899802x0,
+                min = -4103x0x-2896,
+                max = 4103x1033x2896,
+            }
+
+            box
+            {
+                translate = 4602x0x-29,
+                rotate = 0x-899802x0,
+                min = -3298x0x-352,
+                max = 3298x7011x352,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_4 */
+        tile
+        {
+            xy = 4x0,
+
+            box
+            {
+                translate = -731x3570x300,
+                rotate = -250000x0x0,
+                min = -2441x0x-2429,
+                max = 2441x1186x2429,
+            }
+
+            box
+            {
+                translate = -693x3880x-1831,
+                rotate = -250000x0x0,
+                min = -2404x0x-182,
+                max = 2404x6161x182,
+            }
+
+            box
+            {
+                translate = -2703x1804x3559,
+                rotate = -250000x0x0,
+                min = -330x0x-140,
+                max = 330x2976x140,
+            }
+
+            box
+            {
+                translate = 1349x1804x3559,
+                rotate = -250000x0x0,
+                min = -330x0x-140,
+                max = 330x2976x140,
+            }
+
+            box
+            {
+                translate = 1349x92x-112,
+                rotate = -250000x0x0,
+                min = -330x0x-140,
+                max = 330x2976x140,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_5 */
+        tile
+        {
+            xy = 5x0,
+
+            box
+            {
+                translate = 513x3605x-456,
+                rotate = 0x0x250000,
+                min = -2211x0x-2338,
+                max = 2211x1186x2338,
+            }
+
+            box
+            {
+                translate = -1835x3814x-535,
+                rotate = 0x0x250000,
+                min = -182x0x-2392,
+                max = 182x6152x2392,
+            }
+
+            box
+            {
+                translate = -154x145x1549,
+                rotate = 0x0x250000,
+                min = -140x0x-330,
+                max = 140x2976x330,
+            }
+
+            box
+            {
+                translate = 3570x1882x1566,
+                rotate = 0x0x250000,
+                min = -157x0x-315,
+                max = 157x2976x315,
+            }
+
+            box
+            {
+                translate = 3565x1879x-2493,
+                rotate = 0x0x250000,
+                min = -156x0x-310,
+                max = 156x2976x310,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_6 */
+        tile
+        {
+            xy = 6x0,
+
+            box
+            {
+                translate = -530x3283x581,
+                rotate = 150000x0x0,
+                min = -2338x0x-2211,
+                max = 2338x1186x2211,
+            }
+
+            box
+            {
+                translate = -537x3912x2854,
+                rotate = 150000x0x0,
+                min = -2330x0x-182,
+                max = 2330x6067x182,
+            }
+
+            box
+            {
+                translate = 1478x19x1850,
+                rotate = 150000x0x0,
+                min = -330x0x-140,
+                max = 330x2976x140,
+            }
+
+            box
+            {
+                translate = 1474x1081x-2112,
+                rotate = 150000x0x0,
+                min = -330x0x-140,
+                max = 330x2976x140,
+            }
+
+            box
+            {
+                translate = -2538x21x1844,
+                rotate = 150000x0x0,
+                min = -330x0x-140,
+                max = 330x2976x140,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_7 */
+        tile
+        {
+            xy = 7x0,
+
+            box
+            {
+                translate = 563x3127x-694,
+                rotate = 0x0x-150000,
+                min = -2211x0x-2572,
+                max = 2211x1186x2572,
+            }
+
+            box
+            {
+                translate = 2830x3749x-529,
+                rotate = 0x0x-150000,
+                min = -182x0x-2404,
+                max = 182x6161x2404,
+            }
+
+            box
+            {
+                translate = 1837x-12x-2529,
+                rotate = 0x0x-150000,
+                min = -140x0x-330,
+                max = 140x2976x330,
+            }
+
+            box
+            {
+                translate = -2137x1053x1523,
+                rotate = 0x0x-150000,
+                min = -140x0x-330,
+                max = 140x2976x330,
+            }
+
+            box
+            {
+                translate = 1807x-4x1524,
+                rotate = 0x0x-150000,
+                min = -140x0x-330,
+                max = 140x2976x330,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_8 */
+        tile
+        {
+            xy = 0x1,
+
+            box
+            {
+                translate = -766x3234x258,
+                rotate = -250000x0x0,
+                min = -2441x0x-2429,
+                max = 2441x1186x2429,
+            }
+
+            box
+            {
+                translate = -485x3579x-1808,
+                rotate = -250000x0x0,
+                min = -2157x0x-182,
+                max = 2157x4350x182,
+            }
+
+            box
+            {
+                translate = -2703x1807x3441,
+                rotate = -250000x0x0,
+                min = -330x0x-140,
+                max = 330x2976x140,
+            }
+
+            box
+            {
+                translate = 1349x1807x3441,
+                rotate = -250000x0x0,
+                min = -330x0x-140,
+                max = 330x2976x140,
+            }
+
+            box
+            {
+                translate = 1349x95x-231,
+                rotate = -250000x0x0,
+                min = -330x0x-140,
+                max = 330x2976x140,
+            }
+
+            box
+            {
+                translate = -499x7285x-3569,
+                rotate = -250000x0x0,
+                min = -2495x0x-165,
+                max = 2495x2086x165,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_9 */
+        tile
+        {
+            xy = 1x1,
+
+            box
+            {
+                translate = 517x3509x-321,
+                rotate = 0x0x250000,
+                min = -2190x0x-2441,
+                max = 2190x1186x2441,
+            }
+
+            box
+            {
+                translate = -1806x3740x-27,
+                rotate = 0x0x250000,
+                min = -182x0x-2146,
+                max = 182x4350x2146,
+            }
+
+            box
+            {
+                translate = -176x156x1786,
+                rotate = 0x0x250000,
+                min = -149x0x-330,
+                max = 149x2976x330,
+            }
+
+            box
+            {
+                translate = 3537x1888x1788,
+                rotate = 0x0x250000,
+                min = -140x0x-330,
+                max = 140x2976x330,
+            }
+
+            box
+            {
+                translate = 3523x1881x-2253,
+                rotate = 0x0x250000,
+                min = -158x0x-309,
+                max = 158x2976x309,
+            }
+
+            box
+            {
+                translate = -3587x7579x-32,
+                rotate = 0x0x250000,
+                min = -165x0x-2495,
+                max = 165x2042x2495,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_10 */
+        tile
+        {
+            xy = 2x1,
+
+            box
+            {
+                translate = -473x3243x386,
+                rotate = 150000x0x0,
+                min = -2441x0x-2429,
+                max = 2441x1186x2429,
+            }
+
+            box
+            {
+                translate = -388x3809x2858,
+                rotate = 150000x0x0,
+                min = -2344x0x-182,
+                max = 2344x4350x182,
+            }
+
+            box
+            {
+                translate = 1636x28x1884,
+                rotate = 150000x0x0,
+                min = -330x0x-149,
+                max = 330x2976x149,
+            }
+
+            box
+            {
+                translate = 1634x1082x-2051,
+                rotate = 150000x0x0,
+                min = -330x0x-140,
+                max = 330x2976x140,
+            }
+
+            box
+            {
+                translate = -2400x31x1874,
+                rotate = 150000x0x0,
+                min = -309x0x-158,
+                max = 309x2976x158,
+            }
+
+            box
+            {
+                translate = -444x8027x3981,
+                rotate = 150000x0x0,
+                min = -2495x0x-165,
+                max = 2495x1775x165,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_11 */
+        tile
+        {
+            xy = 3x1,
+
+            box
+            {
+                translate = 357x3160x-370,
+                rotate = 0x0x-150000,
+                min = -2429x0x-2441,
+                max = 2429x1186x2441,
+            }
+
+            box
+            {
+                translate = 2837x3723x-486,
+                rotate = 0x0x-150000,
+                min = -182x0x-2157,
+                max = 182x4350x2157,
+            }
+
+            box
+            {
+                translate = 1749x55x-2337,
+                rotate = 0x0x-150000,
+                min = -223x0x-330,
+                max = 223x2976x330,
+            }
+
+            box
+            {
+                translate = -2070x1079x1741,
+                rotate = 0x0x-150000,
+                min = -140x0x-330,
+                max = 140x2976x330,
+            }
+
+            box
+            {
+                translate = 1857x26x1760,
+                rotate = 0x0x-150000,
+                min = -158x0x-309,
+                max = 158x2976x309,
+            }
+
+            box
+            {
+                translate = 3901x7685x-275,
+                rotate = 0x0x-150000,
+                min = -165x0x-2495,
+                max = 165x2086x2495,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_12 */
+        tile
+        {
+            xy = 4x1,
+
+            box
+            {
+                translate = 17x933x425,
+                rotate = 0x-899802x0,
+                min = -3689x0x-3307,
+                max = 3689x3669x3307,
+            }
+
+            box
+            {
+                translate = 121x0x183,
+                rotate = 0x-899802x0,
+                min = -3845x0x-4124,
+                max = 3845x1262x4124,
+            }
+
+            box
+            {
+                translate = -4533x933x-324,
+                rotate = 0x-899802x0,
+                min = -3990x0x-1065,
+                max = 3990x4826x1065,
+            }
+
+            box
+            {
+                translate = 3391x933x-324,
+                rotate = 0x-899802x0,
+                min = -3990x0x-1065,
+                max = 3990x5036x1065,
+            }
+
+            box
+            {
+                translate = -544x0x-3344,
+                rotate = 0x-899802x0,
+                min = -1655x0x-4182,
+                max = 1655x7881x4182,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_13 */
+        tile
+        {
+            xy = 5x1,
+
+            box
+            {
+                translate = -24x933x-688,
+                rotate = 0x0x0,
+                min = -3689x0x-3307,
+                max = 3689x3669x3307,
+            }
+
+            box
+            {
+                translate = 183x0x34,
+                rotate = 0x0x0,
+                min = -3845x0x-4279,
+                max = 3845x1262x4279,
+            }
+
+            box
+            {
+                translate = -325x933x3680,
+                rotate = 0x0x0,
+                min = -3990x0x-1065,
+                max = 3990x5279x1065,
+            }
+
+            box
+            {
+                translate = -325x933x-5048,
+                rotate = 0x0x0,
+                min = -3990x0x-1065,
+                max = 3990x4804x1065,
+            }
+
+            box
+            {
+                translate = -3344x0x-851,
+                rotate = 0x0x0,
+                min = -1655x0x-4182,
+                max = 1655x7881x4182,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_14 */
+        tile
+        {
+            xy = 6x1,
+
+            box
+            {
+                translate = -13x0x516,
+                rotate = 0x-899802x0,
+                min = -3880x0x-4293,
+                max = 3880x1289x4293,
+            }
+
+            box
+            {
+                translate = -3601x1292x406,
+                rotate = 0x-899802x0,
+                min = -4462x0x-1402,
+                max = 4462x5207x1402,
+            }
+
+            box
+            {
+                translate = 3608x1292x414,
+                rotate = 0x-899802x0,
+                min = -4463x0x-1402,
+                max = 4463x4884x1402,
+            }
+
+            box
+            {
+                translate = -223x1301x516,
+                rotate = 0x-899802x0,
+                min = -3880x0x-4084,
+                max = 3880x3044x4084,
+            }
+
+            box
+            {
+                translate = -791x4344x2728,
+                rotate = 0x-899802x0,
+                min = -1668x0x-4084,
+                max = 1668x3044x4084,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_15 */
+        tile
+        {
+            xy = 7x1,
+
+            box
+            {
+                translate = 829x0x223,
+                rotate = 0x0x0,
+                min = -3880x0x-4084,
+                max = 3880x1289x4084,
+            }
+
+            box
+            {
+                translate = 371x1292x3230,
+                rotate = 0x0x0,
+                min = -4462x0x-1402,
+                max = 4462x4282x1402,
+            }
+
+            box
+            {
+                translate = 375x1292x-3608,
+                rotate = 0x0x0,
+                min = -4463x0x-1402,
+                max = 4463x4884x1402,
+            }
+
+            box
+            {
+                translate = 829x1301x223,
+                rotate = 0x0x0,
+                min = -3880x0x-4084,
+                max = 3880x3044x4084,
+            }
+
+            box
+            {
+                translate = 3040x4344x-636,
+                rotate = 0x0x0,
+                min = -1668x0x-4084,
+                max = 1668x3044x4084,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_16 */
+        tile
+        {
+            xy = 0x2,
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = -5000x0x-5000,
+                max = 5000x200x5000,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = -4500x1000x-4000,
+                max = -2500x6400x4500,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = 3700x1000x-4000,
+                max = 5000x6400x4500,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = -3000x1000x-3000,
+                max = 3700x8200x-500,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = -2500x1000x-500,
+                max = 5000x4600x4500,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = -3000x1000x-4000,
+                max = 3700x6400x-3000,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = -4300x0x3700,
+                max = -3600x1000x4200,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = 4300x0x-3600,
+                max = 4800x1000x-3000,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = 4000x0x3800,
+                max = 4800x1000x4300,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_17 */
+        tile
+        {
+            xy = 1x2,
+
+            box
+            {
+                translate = -625x0x0,
+                rotate = 0x0x0,
+                min = -5000x0x-5000,
+                max = 5000x200x5000,
+            }
+
+            box
+            {
+                translate = -625x0x0,
+                rotate = 0x0x0,
+                min = -4000x1000x-4500,
+                max = 4500x6400x-3000,
+            }
+
+            box
+            {
+                translate = -625x0x0,
+                rotate = 0x0x0,
+                min = -4000x1000x3700,
+                max = 4400x6400x5000,
+            }
+
+            box
+            {
+                translate = -625x0x0,
+                rotate = 0x0x0,
+                min = -3000x1000x-3000,
+                max = -1000x8200x3700,
+            }
+
+            box
+            {
+                translate = -625x0x0,
+                rotate = 0x0x0,
+                min = -1000x1000x-3000,
+                max = 4500x4600x3700,
+            }
+
+            box
+            {
+                translate = -625x0x0,
+                rotate = 0x0x0,
+                min = -4000x1000x-3000,
+                max = -3000x6400x3700,
+            }
+
+            box
+            {
+                translate = -625x0x0,
+                rotate = 0x0x0,
+                min = 3700x0x-4200,
+                max = 4300x1000x-3600,
+            }
+
+            box
+            {
+                translate = -625x0x0,
+                rotate = 0x0x0,
+                min = -3800x0x4400,
+                max = -3000x1000x4600,
+            }
+
+            box
+            {
+                translate = -625x0x0,
+                rotate = 0x0x0,
+                min = 3600x0x4000,
+                max = 4400x1000x4600,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_18 */
+        tile
+        {
+            xy = 2x2,
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -5000x0x-5000,
+                max = 5000x200x5000,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -5000x1000x-4000,
+                max = -3500x6400x4500,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = 3300x1000x-4000,
+                max = 4500x6400x4500,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -3500x1000x1500,
+                max = 4500x8200x3500,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -3500x1000x-4000,
+                max = 3300x4600x1500,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -3500x1000x3500,
+                max = 3300x6400x4500,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -4500x0x3800,
+                max = -3800x1000x4500,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = 3800x0x3800,
+                max = 4500x1000x4500,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = 4000x0x-3600,
+                max = 4500x1000x-3000,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_19 */
+        tile
+        {
+            xy = 3x2,
+
+            box
+            {
+                translate = 312x0x0,
+                rotate = 0x0x0,
+                min = -5000x0x-5000,
+                max = 5000x200x5000,
+            }
+
+            box
+            {
+                translate = 312x0x0,
+                rotate = 0x0x0,
+                min = -4000x1000x-5000,
+                max = 4500x6400x-3500,
+            }
+
+            box
+            {
+                translate = 312x0x0,
+                rotate = 0x0x0,
+                min = -4000x1000x3500,
+                max = 4500x6400x4500,
+            }
+
+            box
+            {
+                translate = 312x0x0,
+                rotate = 0x0x0,
+                min = 1000x1000x-3500,
+                max = 3500x8200x3500,
+            }
+
+            box
+            {
+                translate = 312x0x0,
+                rotate = 0x0x0,
+                min = -4000x1000x-3500,
+                max = 1000x4600x3500,
+            }
+
+            box
+            {
+                translate = 312x0x0,
+                rotate = 0x0x0,
+                min = 3500x1000x-3500,
+                max = 4500x6400x3500,
+            }
+
+            box
+            {
+                translate = 312x0x0,
+                rotate = 0x0x0,
+                min = 4000x0x-4400,
+                max = 4500x1000x-3600,
+            }
+
+            box
+            {
+                translate = 312x0x0,
+                rotate = 0x0x0,
+                min = -3600x0x4000,
+                max = -3000x1000x4500,
+            }
+
+            box
+            {
+                translate = 312x0x0,
+                rotate = 0x0x0,
+                min = 3900x0x3800,
+                max = 4500x1000x4500,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_20 */
+        tile
+        {
+            xy = 4x2,
+
+            box
+            {
+                translate = 178x933x-438,
+                rotate = 0x-899802x0,
+                min = -4092x0x-4090,
+                max = 4092x3865x4090,
+            }
+
+            box
+            {
+                translate = -4484x4402x-826,
+                rotate = 0x-899802x0,
+                min = -4131x0x-693,
+                max = 4131x1786x693,
+            }
+
+            box
+            {
+                translate = 4084x4609x-724,
+                rotate = 0x-899802x0,
+                min = -4282x0x-871,
+                max = 4282x1949x871,
+            }
+
+            box
+            {
+                translate = -484x4793x-3380,
+                rotate = 0x-899802x0,
+                min = -1153x0x-3225,
+                max = 1153x2700x3225,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_21 */
+        tile
+        {
+            xy = 5x2,
+
+            box
+            {
+                translate = -685x933x-434,
+                rotate = 0x0x0,
+                min = -3845x0x-4090,
+                max = 3845x3865x4090,
+            }
+
+            box
+            {
+                translate = -826x4402x3073,
+                rotate = 0x0x0,
+                min = -4131x0x-582,
+                max = 4131x1786x582,
+            }
+
+            box
+            {
+                translate = -724x4609x-4116,
+                rotate = 0x0x0,
+                min = -4282x0x-871,
+                max = 4282x1703x871,
+            }
+
+            box
+            {
+                translate = -3380x4916x-607,
+                rotate = 0x0x0,
+                min = -1153x0x-3225,
+                max = 1153x2578x3225,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_22 */
+        tile
+        {
+            xy = 6x2,
+
+            box
+            {
+                translate = -51x933x4,
+                rotate = 1799854x899802x-1799854,
+                min = -4077x0x-3971,
+                max = 4077x3865x3971,
+            }
+
+            box
+            {
+                translate = 3915x4374x-98,
+                rotate = 1799854x899802x-1799854,
+                min = -4131x0x-693,
+                max = 4131x2214x693,
+            }
+
+            box
+            {
+                translate = -3870x4798x253,
+                rotate = 1799854x899802x-1799854,
+                min = -4282x0x-672,
+                max = 4282x1949x672,
+            }
+
+            box
+            {
+                translate = -18x5696x1910,
+                rotate = 1799901x900000x-1565710,
+                min = -1153x0x-3225,
+                max = 1153x2700x3225,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_23 */
+        tile
+        {
+            xy = 7x2,
+
+            box
+            {
+                translate = 1021x933x32,
+                rotate = -1800000x-197x-1800000,
+                min = -4077x0x-3971,
+                max = 4077x3865x3971,
+            }
+
+            box
+            {
+                translate = 527x4374x-4484,
+                rotate = -1800000x-197x-1800000,
+                min = -4131x0x-693,
+                max = 4131x2214x693,
+            }
+
+            box
+            {
+                translate = 878x4608x3318,
+                rotate = -1800000x-197x-1800000,
+                min = -4282x0x-672,
+                max = 4282x1949x672,
+            }
+
+            box
+            {
+                translate = 2064x5396x-954,
+                rotate = -1800000x-197x-1565741,
+                min = -1153x0x-3225,
+                max = 1153x2700x3225,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_28 */
+        tile
+        {
+            xy = 4x3,
+
+            box
+            {
+                translate = 0x767x3432,
+                rotate = -250000x0x0,
+                min = -3000x0x-3000,
+                max = 4000x200x4000,
+            }
+
+            box
+            {
+                translate = 0x767x3432,
+                rotate = -250000x0x0,
+                min = -2600x0x2000,
+                max = -2100x3200x2500,
+            }
+
+            box
+            {
+                translate = 0x767x3432,
+                rotate = -250000x0x0,
+                min = 2300x0x2000,
+                max = 2800x3200x2500,
+            }
+
+            box
+            {
+                translate = 0x767x3432,
+                rotate = -250000x0x0,
+                min = 2300x0x-1900,
+                max = 2800x3200x-1400,
+            }
+
+            box
+            {
+                translate = 0x767x3432,
+                rotate = -250000x0x0,
+                min = -3200x3200x-2000,
+                max = 3000x4800x3000,
+            }
+
+            box
+            {
+                translate = 0x767x3432,
+                rotate = -250000x0x0,
+                min = -3000x4800x-3500,
+                max = 3000x11500x-1500,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_29 */
+        tile
+        {
+            xy = 5x3,
+
+            box
+            {
+                translate = 3432x809x0,
+                rotate = 0x0x250000,
+                min = -3000x0x-3000,
+                max = 4000x200x4000,
+            }
+
+            box
+            {
+                translate = 3432x809x0,
+                rotate = 0x0x250000,
+                min = -1800x0x2200,
+                max = -1300x3200x2700,
+            }
+
+            box
+            {
+                translate = 3432x809x0,
+                rotate = 0x0x250000,
+                min = 2000x0x2200,
+                max = 2500x3200x2700,
+            }
+
+            box
+            {
+                translate = 3432x809x0,
+                rotate = 0x0x250000,
+                min = 2000x0x-2800,
+                max = 2500x3200x-2300,
+            }
+
+            box
+            {
+                translate = 3432x809x0,
+                rotate = 0x0x250000,
+                min = -2000x3200x-3200,
+                max = 3000x4800x3000,
+            }
+
+            box
+            {
+                translate = 3432x809x0,
+                rotate = 0x0x250000,
+                min = -3500x4800x-3000,
+                max = -1800x11500x3000,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_30 */
+        tile
+        {
+            xy = 6x3,
+
+            box
+            {
+                translate = 0x630x-2240,
+                rotate = 150000x0x0,
+                min = -3000x0x-3000,
+                max = 4000x200x4000,
+            }
+
+            box
+            {
+                translate = 0x630x-2240,
+                rotate = 150000x0x0,
+                min = -2500x0x2000,
+                max = -2000x3200x2500,
+            }
+
+            box
+            {
+                translate = 0x630x-2240,
+                rotate = 150000x0x0,
+                min = 2300x0x1900,
+                max = 2800x3200x2400,
+            }
+
+            box
+            {
+                translate = 0x630x-2240,
+                rotate = 150000x0x0,
+                min = 2300x0x-2000,
+                max = 2800x3200x-1500,
+            }
+
+            box
+            {
+                translate = 0x630x-2240,
+                rotate = 150000x0x0,
+                min = -3000x3200x-3200,
+                max = 3000x4800x3000,
+            }
+
+            box
+            {
+                translate = 0x630x-2240,
+                rotate = 150000x0x0,
+                min = -3000x4800x1800,
+                max = 3000x11500x4000,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_31 */
+        tile
+        {
+            xy = 7x3,
+
+            box
+            {
+                translate = -2240x590x0,
+                rotate = 0x0x-150000,
+                min = -3000x0x-3000,
+                max = 4000x200x4000,
+            }
+
+            box
+            {
+                translate = -2240x590x0,
+                rotate = 0x0x-150000,
+                min = -2000x0x2100,
+                max = -1500x3200x2600,
+            }
+
+            box
+            {
+                translate = -2240x590x0,
+                rotate = 0x0x-150000,
+                min = 2000x0x2100,
+                max = 2500x3200x2600,
+            }
+
+            box
+            {
+                translate = -2240x590x0,
+                rotate = 0x0x-150000,
+                min = 2000x0x-2800,
+                max = 2500x3200x-2300,
+            }
+
+            box
+            {
+                translate = -2240x590x0,
+                rotate = 0x0x-150000,
+                min = -3200x3200x-3000,
+                max = 3000x4800x3000,
+            }
+
+            box
+            {
+                translate = -2240x590x0,
+                rotate = 0x0x-150000,
+                min = 1900x4800x-3000,
+                max = 4000x11500x3000,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_32 */
+        tile
+        {
+            xy = 0x4,
+
+            box
+            {
+                translate = -81x1009x-910,
+                rotate = 0x-899802x0,
+                min = -4084x0x-4040,
+                max = 4084x3753x4040,
+            }
+
+            box
+            {
+                translate = 63x4756x-3838,
+                rotate = 0x-899802x0,
+                min = -893x0x-4083,
+                max = 893x3761x4083,
+            }
+
+            box
+            {
+                translate = -3471x4759x-890,
+                rotate = 0x-899802x0,
+                min = -4084x0x-673,
+                max = 4084x1470x673,
+            }
+
+            box
+            {
+                translate = 3470x4759x-910,
+                rotate = 0x-899802x0,
+                min = -4084x0x-610,
+                max = 4084x1571x610,
+            }
+
+            box
+            {
+                translate = 3843x0x-3906,
+                rotate = 0x-899802x0,
+                min = -529x0x-489,
+                max = 529x1289x489,
+            }
+
+            box
+            {
+                translate = -3289x0x2834,
+                rotate = 0x-899802x0,
+                min = -529x0x-552,
+                max = 529x1289x552,
+            }
+
+            box
+            {
+                translate = 3726x0x2802,
+                rotate = 0x-899802x0,
+                min = -549x0x-552,
+                max = 549x1289x552,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_33 */
+        tile
+        {
+            xy = 1x4,
+
+            box
+            {
+                translate = -514x1009x-20,
+                rotate = 0x0x0,
+                min = -4084x0x-4040,
+                max = 4084x3753x4040,
+            }
+
+            box
+            {
+                translate = -3750x4756x-63,
+                rotate = 0x0x0,
+                min = -847x0x-4083,
+                max = 847x3534x4083,
+            }
+
+            box
+            {
+                translate = -514x4759x3407,
+                rotate = 0x0x0,
+                min = -4084x0x-610,
+                max = 4084x1609x610,
+            }
+
+            box
+            {
+                translate = -514x4759x-3525,
+                rotate = 0x0x0,
+                min = -4084x0x-610,
+                max = 4084x1609x610,
+            }
+
+            box
+            {
+                translate = -3904x0x3527,
+                rotate = 0x0x0,
+                min = -529x0x-489,
+                max = 529x1289x489,
+            }
+
+            box
+            {
+                translate = 2834x0x3465,
+                rotate = 0x0x0,
+                min = -529x0x-552,
+                max = 529x1289x552,
+            }
+
+            box
+            {
+                translate = 3076x0x-3411,
+                rotate = 0x0x0,
+                min = -458x0x-552,
+                max = 458x1289x552,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_34 */
+        tile
+        {
+            xy = 2x4,
+
+            box
+            {
+                translate = 67x1009x577,
+                rotate = 1799854x899802x-1799854,
+                min = -4084x0x-4040,
+                max = 4084x3753x4040,
+            }
+
+            box
+            {
+                translate = 214x4756x3525,
+                rotate = 1799854x899802x-1799854,
+                min = -893x0x-4083,
+                max = 893x3761x4083,
+            }
+
+            box
+            {
+                translate = 3362x4759x350,
+                rotate = 1799854x899802x-1799854,
+                min = -4084x0x-673,
+                max = 4084x1470x673,
+            }
+
+            box
+            {
+                translate = -3504x4759x546,
+                rotate = 1799854x899802x-1799854,
+                min = -4084x0x-610,
+                max = 4084x1571x610,
+            }
+
+            box
+            {
+                translate = -3268x0x4151,
+                rotate = 1799854x899802x-1799854,
+                min = -472x0x-553,
+                max = 472x1289x553,
+            }
+
+            box
+            {
+                translate = 3703x0x4009,
+                rotate = 1799854x899802x-1799854,
+                min = -598x0x-488,
+                max = 598x1289x488,
+            }
+
+            box
+            {
+                translate = 3869x0x-2609,
+                rotate = 1799854x899802x-1799854,
+                min = -469x0x-552,
+                max = 469x1289x552,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_35 */
+        tile
+        {
+            xy = 3x4,
+
+            box
+            {
+                translate = 702x1009x-67,
+                rotate = -1800000x-197x-1800000,
+                min = -4084x0x-4040,
+                max = 4084x3753x4040,
+            }
+
+            box
+            {
+                translate = 3838x4756x318,
+                rotate = -1800000x-197x-1800000,
+                min = -893x0x-4083,
+                max = 893x3761x4083,
+            }
+
+            box
+            {
+                translate = 890x4759x-3471,
+                rotate = -1800000x-197x-1800000,
+                min = -4084x0x-673,
+                max = 4084x1470x673,
+            }
+
+            box
+            {
+                translate = 858x4759x3470,
+                rotate = -1800000x-197x-1800000,
+                min = -4084x0x-610,
+                max = 4084x1571x610,
+            }
+
+            box
+            {
+                translate = 4254x0x3633,
+                rotate = -1800000x-197x-1800000,
+                min = -543x0x-553,
+                max = 543x1289x553,
+            }
+
+            box
+            {
+                translate = 4506x0x-3228,
+                rotate = -1800000x-197x-1800000,
+                min = -529x0x-488,
+                max = 529x1289x488,
+            }
+
+            box
+            {
+                translate = -2372x0x3726,
+                rotate = -1800000x-197x-1800000,
+                min = -549x0x-552,
+                max = 549x1289x552,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_36 */
+        tile
+        {
+            xy = 4x4,
+
+            box
+            {
+                translate = -343x2518x-1744,
+                rotate = 1800000x-899802x1800000,
+                min = -2505x0x-2719,
+                max = 2505x1126x2719,
+            }
+
+            box
+            {
+                translate = -566x3647x-4168,
+                rotate = 0x-899802x0,
+                min = -635x0x-2352,
+                max = 635x4408x2352,
+            }
+
+            properties
+            {
+                Surface = 15,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_37 */
+        tile
+        {
+            xy = 5x4,
+
+            box
+            {
+                translate = -1593x2518x-494,
+                rotate = -1800000x-197x-1800000,
+                min = -2505x0x-2719,
+                max = 2505x1126x2719,
+            }
+
+            box
+            {
+                translate = -3964x3647x-550,
+                rotate = -1800000x-197x-1800000,
+                min = -635x0x-2352,
+                max = 635x4408x2352,
+            }
+
+            properties
+            {
+                Surface = 15,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_38 */
+        tile
+        {
+            xy = 6x4,
+
+            box
+            {
+                translate = -494x2518x1293,
+                rotate = 0x-899802x0,
+                min = -2289x0x-2719,
+                max = 2289x1126x2719,
+            }
+
+            box
+            {
+                translate = -551x3647x2946,
+                rotate = 0x-899802x0,
+                min = -635x0x-2352,
+                max = 635x4408x2352,
+            }
+
+            properties
+            {
+                Surface = 15,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_39 */
+        tile
+        {
+            xy = 7x4,
+
+            box
+            {
+                translate = 1292x2518x-326,
+                rotate = 0x0x0,
+                min = -2289x0x-2719,
+                max = 2289x1126x2719,
+            }
+
+            box
+            {
+                translate = 2946x3647x-420,
+                rotate = 0x0x0,
+                min = -635x0x-2352,
+                max = 635x4408x2352,
+            }
+
+            properties
+            {
+                Surface = 15,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_40 */
+        tile
+        {
+            xy = 0x5,
+
+            box
+            {
+                translate = 306x3831x303,
+                rotate = -250000x0x0,
+                min = -2355x0x-1883,
+                max = 2355x1375x1883,
+            }
+
+            box
+            {
+                translate = 311x4257x-2061,
+                rotate = -250000x0x0,
+                min = -2354x0x-536,
+                max = 2354x4859x536,
+            }
+
+            box
+            {
+                translate = 2472x244x158,
+                rotate = -250000x0x0,
+                min = -150x0x-247,
+                max = 150x3186x247,
+            }
+
+            box
+            {
+                translate = -1916x1650x3185,
+                rotate = -250000x0x0,
+                min = -162x0x-170,
+                max = 162x3192x170,
+            }
+
+            box
+            {
+                translate = 2467x1613x3144,
+                rotate = -250000x0x0,
+                min = -175x0x-223,
+                max = 175x3209x223,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_41 */
+        tile
+        {
+            xy = 1x5,
+
+            box
+            {
+                translate = 208x3996x19,
+                rotate = 0x0x250000,
+                min = -1974x0x-2289,
+                max = 1974x1375x2289,
+            }
+
+            box
+            {
+                translate = -2259x4373x19,
+                rotate = 0x0x250000,
+                min = -317x0x-2289,
+                max = 317x4859x2289,
+            }
+
+            box
+            {
+                translate = -19x467x2098,
+                rotate = 0x0x250000,
+                min = -277x0x-210,
+                max = 277x3098x210,
+            }
+
+            box
+            {
+                translate = 2977x1864x2147,
+                rotate = 0x0x250000,
+                min = -239x0x-162,
+                max = 239x3098x162,
+            }
+
+            box
+            {
+                translate = 3048x1898x-2226,
+                rotate = 0x0x250000,
+                min = -160x0x-175,
+                max = 160x3098x175,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_42 */
+        tile
+        {
+            xy = 2x5,
+
+            box
+            {
+                translate = 70x3650x612,
+                rotate = 150000x0x0,
+                min = -2355x0x-1883,
+                max = 2355x1584x1883,
+            }
+
+            box
+            {
+                translate = -27x4491x2825,
+                rotate = 150000x0x0,
+                min = -2354x0x-536,
+                max = 2354x4859x536,
+            }
+
+            box
+            {
+                translate = -2141x154x1335,
+                rotate = 150000x0x0,
+                min = -150x0x-247,
+                max = 150x3186x247,
+            }
+
+            box
+            {
+                translate = 2258x123x1432,
+                rotate = 150000x0x0,
+                min = -162x0x-170,
+                max = 162x3192x170,
+            }
+
+            box
+            {
+                translate = 2204x984x-1843,
+                rotate = 150000x0x0,
+                min = -175x0x-223,
+                max = 175x3209x223,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_43 */
+        tile
+        {
+            xy = 3x5,
+
+            box
+            {
+                translate = 612x3631x-70,
+                rotate = 0x0x-150000,
+                min = -1883x0x-2355,
+                max = 1883x1584x2355,
+            }
+
+            box
+            {
+                translate = 2825x4472x27,
+                rotate = 0x0x-150000,
+                min = -536x0x-2354,
+                max = 536x4859x2354,
+            }
+
+            box
+            {
+                translate = 1335x134x2141,
+                rotate = 0x0x-150000,
+                min = -247x0x-150,
+                max = 247x3186x150,
+            }
+
+            box
+            {
+                translate = 1432x103x-2258,
+                rotate = 0x0x-150000,
+                min = -170x0x-162,
+                max = 170x3192x162,
+            }
+
+            box
+            {
+                translate = -1842x964x2115,
+                rotate = 0x0x-150000,
+                min = -223x0x-175,
+                max = 223x3209x175,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_44 */
+        tile
+        {
+            xy = 4x5,
+
+            box
+            {
+                translate = -100x3076x-998,
+                rotate = -250000x0x0,
+                min = -2167x0x-499,
+                max = 2167x7452x499,
+            }
+
+            box
+            {
+                translate = 1798x148x150,
+                rotate = -250000x0x0,
+                min = -234x0x-326,
+                max = 234x3120x326,
+            }
+
+            box
+            {
+                translate = -2037x1992x4104,
+                rotate = -250000x0x0,
+                min = -234x0x-234,
+                max = 234x3120x234,
+            }
+
+            box
+            {
+                translate = 1826x1979x4077,
+                rotate = -250000x0x0,
+                min = -234x0x-234,
+                max = 234x3120x234,
+            }
+
+            box
+            {
+                translate = -74x3960x899,
+                rotate = -250000x0x0,
+                min = -2186x0x-2315,
+                max = 2186x1681x2315,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_45 */
+        tile
+        {
+            xy = 5x5,
+
+            box
+            {
+                translate = -1247x3061x-79,
+                rotate = 0x0x250000,
+                min = -301x0x-2350,
+                max = 301x7289x2350,
+            }
+
+            box
+            {
+                translate = 106x228x2037,
+                rotate = 0x0x250000,
+                min = -326x0x-234,
+                max = 326x3120x234,
+            }
+
+            box
+            {
+                translate = 3997x2043x2037,
+                rotate = 0x0x250000,
+                min = -234x0x-234,
+                max = 234x3120x234,
+            }
+
+            box
+            {
+                translate = 3997x2043x-1826,
+                rotate = 0x0x250000,
+                min = -234x0x-234,
+                max = 234x3120x234,
+            }
+
+            box
+            {
+                translate = 692x3965x-75,
+                rotate = 0x0x250000,
+                min = -2432x0x-2337,
+                max = 2432x1681x2337,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_46 */
+        tile
+        {
+            xy = 6x5,
+
+            box
+            {
+                translate = -1593x77x1546,
+                rotate = 150000x0x0,
+                min = -343x0x-356,
+                max = 343x10471x356,
+            }
+
+            box
+            {
+                translate = 2295x109x1427,
+                rotate = 150000x0x0,
+                min = -343x0x-296,
+                max = 343x10471x296,
+            }
+
+            box
+            {
+                translate = 2295x1234x-2770,
+                rotate = 150000x0x0,
+                min = -343x0x-162,
+                max = 343x3592x162,
+            }
+
+            box
+            {
+                translate = 255x3978x303,
+                rotate = 150000x0x0,
+                min = -2382x0x-2392,
+                max = 2382x1511x2392,
+            }
+
+            box
+            {
+                translate = -619x4637x2879,
+                rotate = 150000x0x0,
+                min = -89x0x-75,
+                max = 89x4713x75,
+            }
+
+            box
+            {
+                translate = 4x4637x2879,
+                rotate = 150000x0x0,
+                min = -89x0x-75,
+                max = 89x4713x75,
+            }
+
+            box
+            {
+                translate = 652x4637x2879,
+                rotate = 150000x0x0,
+                min = -89x0x-75,
+                max = 89x4713x75,
+            }
+
+            box
+            {
+                translate = 1302x4637x2879,
+                rotate = 150000x0x0,
+                min = -89x0x-75,
+                max = 89x4713x75,
+            }
+
+            box
+            {
+                translate = 255x9167x3757,
+                rotate = 150000x0x0,
+                min = -2382x0x-399,
+                max = 2382x973x399,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_47 */
+        tile
+        {
+            xy = 7x5,
+
+            box
+            {
+                translate = 2256x2776x2034,
+                rotate = 0x0x-150000,
+                min = -376x0x-236,
+                max = 376x7536x236,
+            }
+
+            box
+            {
+                translate = -2404x1088x2037,
+                rotate = 0x0x-150000,
+                min = -234x0x-234,
+                max = 234x2839x234,
+            }
+
+            box
+            {
+                translate = 1449x56x1972,
+                rotate = 0x0x-150000,
+                min = -296x0x-301,
+                max = 296x2843x301,
+            }
+
+            box
+            {
+                translate = 1600x16x-2177,
+                rotate = 0x0x-150000,
+                min = -294x0x-234,
+                max = 294x2833x234,
+            }
+
+            box
+            {
+                translate = 274x3307x-75,
+                rotate = 0x0x-150000,
+                min = -2432x0x-2337,
+                max = 2432x1681x2337,
+            }
+
+            box
+            {
+                translate = 2256x2776x-2170,
+                rotate = 0x0x-150000,
+                min = -376x0x-236,
+                max = 376x7652x236,
+            }
+
+            box
+            {
+                translate = 2764x4011x967,
+                rotate = 0x0x-150000,
+                min = -72x0x-82,
+                max = 72x5111x82,
+            }
+
+            box
+            {
+                translate = 2764x4011x342,
+                rotate = 0x0x-150000,
+                min = -72x0x-82,
+                max = 72x5111x82,
+            }
+
+            box
+            {
+                translate = 2764x4011x-287,
+                rotate = 0x0x-150000,
+                min = -72x0x-82,
+                max = 72x5111x82,
+            }
+
+            box
+            {
+                translate = 2764x4011x-906,
+                rotate = 0x0x-150000,
+                min = -72x0x-82,
+                max = 72x5111x82,
+            }
+
+            box
+            {
+                translate = 3918x8976x-65,
+                rotate = 0x0x-150000,
+                min = -376x0x-1868,
+                max = 376x1116x1868,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_50 */
+        tile
+        {
+            xy = 2x6,
+
+            box
+            {
+                translate = 0x0x312,
+                rotate = 0x0x0,
+                min = -3000x3600x-3000,
+                max = 2400x4200x2000,
+            }
+
+            box
+            {
+                translate = 0x0x312,
+                rotate = 0x0x0,
+                min = -4000x0x-3500,
+                max = 3500x200x2500,
+            }
+
+            box
+            {
+                translate = 0x1177x-1764,
+                rotate = 731764x0x0,
+                min = 2000x3200x-2000,
+                max = 2400x3600x2000,
+            }
+
+            box
+            {
+                translate = 0x1177x-1764,
+                rotate = 731764x0x0,
+                min = -2600x3200x-2000,
+                max = -2100x3600x2000,
+            }
+
+            box
+            {
+                translate = 0x612x2636,
+                rotate = -539310x0x0,
+                min = -3000x3400x-3000,
+                max = 2400x3800x1500,
+            }
+
+            box
+            {
+                translate = 0x4335x5266,
+                rotate = -547677x0x0,
+                min = -2800x3400x-3000,
+                max = -2400x3800x3800,
+            }
+
+            box
+            {
+                translate = 0x4335x5266,
+                rotate = -547677x0x0,
+                min = 1800x3400x-3000,
+                max = 2400x3800x3800,
+            }
+
+            box
+            {
+                translate = 0x4335x5266,
+                rotate = -547677x0x0,
+                min = -2800x3400x-200,
+                max = 2400x3800x3800,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_51 */
+        tile
+        {
+            xy = 3x6,
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -3000x3400x-3200,
+                max = 2000x4200x2200,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -3000x0x-4200,
+                max = 2800x200x3000,
+            }
+
+            box
+            {
+                translate = 2635x683x0,
+                rotate = 0x0x546314,
+                min = -3000x3400x-3200,
+                max = 1000x3900x2200,
+            }
+
+            box
+            {
+                translate = -2054x1193x0,
+                rotate = 0x0x-735262,
+                min = -1500x3400x-2800,
+                max = 2000x3800x-2400,
+            }
+
+            box
+            {
+                translate = -1935x1609x0,
+                rotate = 0x0x-798011,
+                min = -1500x3200x2000,
+                max = 2000x3800x2200,
+            }
+
+            box
+            {
+                translate = 5272x4397x0,
+                rotate = 0x0x546314,
+                min = -3000x3400x-3000,
+                max = 4000x3900x-2600,
+            }
+
+            box
+            {
+                translate = 5272x4397x0,
+                rotate = 0x0x546314,
+                min = -3000x3400x1700,
+                max = 4000x3900x2200,
+            }
+
+            box
+            {
+                translate = 5272x4397x0,
+                rotate = 0x0x546314,
+                min = 0x3400x-3000,
+                max = 4000x3900x2200,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_52 */
+        tile
+        {
+            xy = 4x6,
+
+            box
+            {
+                translate = 801x4419x763,
+                rotate = -250000x0x0,
+                min = -2325x0x-2573,
+                max = 2325x1103x2573,
+            }
+
+            box
+            {
+                translate = 801x4550x-1586,
+                rotate = -250000x0x0,
+                min = -2325x0x-497,
+                max = 2325x6065x497,
+            }
+
+            box
+            {
+                translate = -1144x2027x4298,
+                rotate = -250000x0x0,
+                min = -264x0x-238,
+                max = 264x3559x238,
+            }
+
+            box
+            {
+                translate = 2771x2027x4298,
+                rotate = -250000x0x0,
+                min = -264x0x-238,
+                max = 264x3559x238,
+            }
+
+            box
+            {
+                translate = 2771x212x406,
+                rotate = -250000x0x0,
+                min = -264x0x-238,
+                max = 264x3559x238,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_53 */
+        tile
+        {
+            xy = 5x6,
+
+            box
+            {
+                translate = 704x4452x282,
+                rotate = 0x0x250000,
+                min = -2573x0x-2325,
+                max = 2573x1103x2325,
+            }
+
+            box
+            {
+                translate = -1586x4658x329,
+                rotate = 0x0x250000,
+                min = -497x0x-2325,
+                max = 497x6065x2325,
+            }
+
+            box
+            {
+                translate = 255x202x2254,
+                rotate = 0x0x250000,
+                min = -264x0x-238,
+                max = 264x3559x238,
+            }
+
+            box
+            {
+                translate = 4167x2026x2274,
+                rotate = 0x0x250000,
+                min = -264x0x-237,
+                max = 264x3559x237,
+            }
+
+            box
+            {
+                translate = 4301x2089x-1507,
+                rotate = 0x0x250000,
+                min = -264x0x-238,
+                max = 264x3559x238,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_54 */
+        tile
+        {
+            xy = 6x6,
+
+            box
+            {
+                translate = 801x4122x254,
+                rotate = 150000x0x0,
+                min = -2325x0x-2573,
+                max = 2325x1103x2573,
+            }
+
+            box
+            {
+                translate = 801x4656x2550,
+                rotate = 150000x0x0,
+                min = -2325x0x-497,
+                max = 2325x6065x497,
+            }
+
+            box
+            {
+                translate = -1349x57x1275,
+                rotate = 150000x0x0,
+                min = -264x0x-238,
+                max = 264x3559x238,
+            }
+
+            box
+            {
+                translate = 2426x145x944,
+                rotate = 150000x0x0,
+                min = -311x0x-297,
+                max = 311x3559x297,
+            }
+
+            box
+            {
+                translate = 2536x1249x-3175,
+                rotate = 150000x0x0,
+                min = -264x0x-238,
+                max = 264x3559x238,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_55 */
+        tile
+        {
+            xy = 7x6,
+
+            box
+            {
+                translate = 566x3958x649,
+                rotate = 0x0x-150000,
+                min = -2573x0x-2325,
+                max = 2573x1103x2325,
+            }
+
+            box
+            {
+                translate = 2550x4622x328,
+                rotate = 0x0x-150000,
+                min = -497x0x-2325,
+                max = 497x6065x2325,
+            }
+
+            box
+            {
+                translate = -2448x975x2621,
+                rotate = 0x0x-150000,
+                min = -264x0x-238,
+                max = 264x3559x238,
+            }
+
+            box
+            {
+                translate = 1119x19x2242,
+                rotate = 0x0x-150000,
+                min = -264x0x-324,
+                max = 264x3559x324,
+            }
+
+            box
+            {
+                translate = 1167x6x-1993,
+                rotate = 0x0x-150000,
+                min = -264x0x-238,
+                max = 264x3559x238,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_56 */
+        tile
+        {
+            xy = 0x7,
+
+            box
+            {
+                translate = 215x4017x57,
                 rotate = -250000x0x0,
                 min = -2393x0x-2460,
                 max = 2393x1172x2460,
@@ -21,7 +2827,7 @@ tileGeometry
 
             box
             {
-                translate = 506x4471x-2375,
+                translate = 506x4509x-2375,
                 rotate = -250000x0x0,
                 min = -2325x0x-497,
                 max = 2325x4198x497,
@@ -29,7 +2835,7 @@ tileGeometry
 
             box
             {
-                translate = 2302x134x-278,
+                translate = 2302x172x-278,
                 rotate = -250000x0x0,
                 min = -306x0x-318,
                 max = 306x3352x318,
@@ -37,7 +2843,7 @@ tileGeometry
 
             box
             {
-                translate = -1702x1914x3538,
+                translate = -1702x1951x3538,
                 rotate = -250000x0x0,
                 min = -237x0x-173,
                 max = 237x3347x173,
@@ -45,7 +2851,7 @@ tileGeometry
 
             box
             {
-                translate = 2319x1909x3528,
+                translate = 2319x1947x3528,
                 rotate = -250000x0x0,
                 min = -308x0x-184,
                 max = 308x3347x184,
@@ -58,14 +2864,14 @@ tileGeometry
             }
         }
 
-        /* chairbarricade_tilted_01_1 */
+        /* chairbarricade_tilted_01_57 */
         tile
         {
-            xy = 1x0,
+            xy = 1x7,
 
             box
             {
-                translate = 284x4047x129,
+                translate = 284x4393x129,
                 rotate = 0x0x250000,
                 min = -2460x0x-2393,
                 max = 2460x1172x2393,
@@ -73,7 +2879,7 @@ tileGeometry
 
             box
             {
-                translate = -2375x4433x329,
+                translate = -2375x4779x329,
                 rotate = 0x0x250000,
                 min = -497x0x-2325,
                 max = 497x4198x2325,
@@ -81,7 +2887,7 @@ tileGeometry
 
             box
             {
-                translate = -196x134x2185,
+                translate = -196x481x2185,
                 rotate = 0x0x250000,
                 min = -318x0x-306,
                 max = 318x3662x306,
@@ -89,7 +2895,7 @@ tileGeometry
 
             box
             {
-                translate = 3689x1946x2274,
+                translate = 3689x2292x2274,
                 rotate = 0x0x250000,
                 min = -264x0x-237,
                 max = 264x3662x237,
@@ -97,7 +2903,7 @@ tileGeometry
 
             box
             {
-                translate = 3823x2008x-1507,
+                translate = 3823x2355x-1507,
                 rotate = 0x0x250000,
                 min = -264x0x-238,
                 max = 264x3662x238,
@@ -108,6 +2914,4618 @@ tileGeometry
                 Surface = 18,
                 Translucent = true,
             }
+        }
+
+        /* chairbarricade_tilted_01_59 */
+        tile
+        {
+            xy = 3x7,
+
+            box
+            {
+                translate = 95x3854x-77,
+                rotate = 0x0x-150000,
+                min = -2640x0x-2393,
+                max = 2640x1172x2393,
+            }
+
+            box
+            {
+                translate = 2955x4308x-88,
+                rotate = 0x0x-150000,
+                min = -578x0x-2398,
+                max = 578x4198x2398,
+            }
+
+            box
+            {
+                translate = 1481x22x2006,
+                rotate = 0x0x-150000,
+                min = -318x0x-306,
+                max = 318x3352x306,
+            }
+
+            box
+            {
+                translate = 1264x80x-2229,
+                rotate = 0x0x-150000,
+                min = -232x0x-236,
+                max = 232x3347x236,
+            }
+
+            box
+            {
+                translate = -2299x1035x1998,
+                rotate = 0x0x-150000,
+                min = -249x0x-308,
+                max = 249x3347x308,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_60 */
+        tile
+        {
+            xy = 4x7,
+
+            box
+            {
+                translate = 36x3999x57,
+                rotate = -250000x0x0,
+                min = -2393x0x-2460,
+                max = 2393x1172x2460,
+            }
+
+            box
+            {
+                translate = 341x4491x-2375,
+                rotate = -250000x0x0,
+                min = -2325x0x-497,
+                max = 2325x4198x497,
+            }
+
+            box
+            {
+                translate = 2185x154x-279,
+                rotate = -250000x0x0,
+                min = -306x0x-318,
+                max = 306x3352x318,
+            }
+
+            box
+            {
+                translate = -1804x1934x3538,
+                rotate = -250000x0x0,
+                min = -237x0x-173,
+                max = 237x3347x173,
+            }
+
+            box
+            {
+                translate = 2134x1929x3528,
+                rotate = -250000x0x0,
+                min = -308x0x-184,
+                max = 308x3347x184,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_61 */
+        tile
+        {
+            xy = 5x7,
+
+            box
+            {
+                translate = 300x4262x129,
+                rotate = 0x0x250000,
+                min = -2460x0x-2393,
+                max = 2460x1172x2393,
+            }
+
+            box
+            {
+                translate = -2375x4641x329,
+                rotate = 0x0x250000,
+                min = -497x0x-2325,
+                max = 497x4198x2325,
+            }
+
+            box
+            {
+                translate = -167x356x2185,
+                rotate = 0x0x250000,
+                min = -318x0x-306,
+                max = 318x3662x306,
+            }
+
+            box
+            {
+                translate = 3714x2165x2274,
+                rotate = 0x0x250000,
+                min = -264x0x-237,
+                max = 264x3662x237,
+            }
+
+            box
+            {
+                translate = 3814x2212x-1507,
+                rotate = 0x0x250000,
+                min = -264x0x-238,
+                max = 264x3662x238,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_01_63 */
+        tile
+        {
+            xy = 7x7,
+
+            box
+            {
+                translate = 95x3830x-77,
+                rotate = 0x0x-150000,
+                min = -2640x0x-2393,
+                max = 2640x1172x2393,
+            }
+
+            box
+            {
+                translate = 2955x4283x-88,
+                rotate = 0x0x-150000,
+                min = -578x0x-2398,
+                max = 578x4198x2398,
+            }
+
+            box
+            {
+                translate = 1380x24x2006,
+                rotate = 0x0x-150000,
+                min = -318x0x-306,
+                max = 318x3352x306,
+            }
+
+            box
+            {
+                translate = 1114x96x-2229,
+                rotate = 0x0x-150000,
+                min = -232x0x-236,
+                max = 232x3347x236,
+            }
+
+            box
+            {
+                translate = -2447x1050x1998,
+                rotate = 0x0x-150000,
+                min = -249x0x-308,
+                max = 249x3347x308,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+    }
+
+    tileset
+    {
+        name = chairbarricade_tilted_02,
+
+        /* chairbarricade_tilted_02_4 */
+        tile
+        {
+            xy = 4x0,
+
+            box
+            {
+                translate = -165x0x-574,
+                rotate = 0x-899802x0,
+                min = -4144x0x-4284,
+                max = 4144x4809x4284,
+            }
+
+            box
+            {
+                translate = -129x4412x-3356,
+                rotate = 0x-899802x0,
+                min = -1568x0x-5000,
+                max = 1568x3836x5000,
+            }
+
+            box
+            {
+                translate = 3850x4350x898,
+                rotate = 0x-899802x0,
+                min = -2671x0x-850,
+                max = 2671x2100x850,
+            }
+
+            box
+            {
+                translate = -4011x4350x872,
+                rotate = 0x-899802x0,
+                min = -2874x0x-850,
+                max = 2874x2100x850,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_5 */
+        tile
+        {
+            xy = 5x0,
+
+            box
+            {
+                translate = -262x0x165,
+                rotate = 0x0x0,
+                min = -4144x0x-4284,
+                max = 4144x4809x4284,
+            }
+
+            box
+            {
+                translate = -3043x4412x0,
+                rotate = 0x0x0,
+                min = -1568x0x-5000,
+                max = 1568x3836x5000,
+            }
+
+            box
+            {
+                translate = 1210x4350x-3850,
+                rotate = 0x0x0,
+                min = -2671x0x-850,
+                max = 2671x2100x850,
+            }
+
+            box
+            {
+                translate = 775x4350x4038,
+                rotate = 0x0x0,
+                min = -2874x0x-850,
+                max = 2874x2100x850,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_6 */
+        tile
+        {
+            xy = 6x0,
+
+            box
+            {
+                translate = 165x0x685,
+                rotate = 1799854x899802x-1799854,
+                min = -4144x0x-4284,
+                max = 4144x4809x4284,
+            }
+
+            box
+            {
+                translate = 129x4412x2859,
+                rotate = 1799854x899802x-1799854,
+                min = -1568x0x-5000,
+                max = 1568x3836x5000,
+            }
+
+            box
+            {
+                translate = -3455x4350x-829,
+                rotate = 1799854x899802x-1799854,
+                min = -2671x0x-850,
+                max = 2671x2100x850,
+            }
+
+            box
+            {
+                translate = 3727x4350x-671,
+                rotate = 1799854x899802x-1799854,
+                min = -2874x0x-850,
+                max = 2874x2100x850,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_7 */
+        tile
+        {
+            xy = 7x0,
+
+            box
+            {
+                translate = 574x0x-165,
+                rotate = -1800000x-197x-1800000,
+                min = -4144x0x-4284,
+                max = 4144x4809x4284,
+            }
+
+            box
+            {
+                translate = 3172x4412x-129,
+                rotate = -1800000x-197x-1800000,
+                min = -1568x0x-5000,
+                max = 1568x3836x5000,
+            }
+
+            box
+            {
+                translate = -898x4350x3455,
+                rotate = -1800000x-197x-1800000,
+                min = -2671x0x-850,
+                max = 2671x2100x850,
+            }
+
+            box
+            {
+                translate = -872x4350x-3727,
+                rotate = -1800000x-197x-1800000,
+                min = -2874x0x-850,
+                max = 2874x2100x850,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_8 */
+        tile
+        {
+            xy = 0x1,
+
+            box
+            {
+                translate = 178x933x-438,
+                rotate = 0x-899802x0,
+                min = -4092x0x-4090,
+                max = 4092x3865x4090,
+            }
+
+            box
+            {
+                translate = -4484x4402x-826,
+                rotate = 0x-899802x0,
+                min = -4131x0x-693,
+                max = 4131x1786x693,
+            }
+
+            box
+            {
+                translate = 4084x4609x-724,
+                rotate = 0x-899802x0,
+                min = -4282x0x-871,
+                max = 4282x1949x871,
+            }
+
+            box
+            {
+                translate = -484x4793x-3380,
+                rotate = 0x-899802x0,
+                min = -1153x0x-3225,
+                max = 1153x2700x3225,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_9 */
+        tile
+        {
+            xy = 1x1,
+
+            box
+            {
+                translate = -685x933x-434,
+                rotate = 0x0x0,
+                min = -3845x0x-4090,
+                max = 3845x3865x4090,
+            }
+
+            box
+            {
+                translate = -826x4402x3073,
+                rotate = 0x0x0,
+                min = -4131x0x-582,
+                max = 4131x1786x582,
+            }
+
+            box
+            {
+                translate = -724x4609x-4116,
+                rotate = 0x0x0,
+                min = -4282x0x-871,
+                max = 4282x1703x871,
+            }
+
+            box
+            {
+                translate = -3380x4916x-607,
+                rotate = 0x0x0,
+                min = -1153x0x-3225,
+                max = 1153x2578x3225,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_10 */
+        tile
+        {
+            xy = 2x1,
+
+            box
+            {
+                translate = -51x933x4,
+                rotate = 1799854x899802x-1799854,
+                min = -4077x0x-3971,
+                max = 4077x3865x3971,
+            }
+
+            box
+            {
+                translate = 3915x4374x-98,
+                rotate = 1799854x899802x-1799854,
+                min = -4131x0x-693,
+                max = 4131x2214x693,
+            }
+
+            box
+            {
+                translate = -3870x4798x253,
+                rotate = 1799854x899802x-1799854,
+                min = -4282x0x-672,
+                max = 4282x1949x672,
+            }
+
+            box
+            {
+                translate = -18x5696x1910,
+                rotate = 1799901x900000x-1565710,
+                min = -1153x0x-3225,
+                max = 1153x2700x3225,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_11 */
+        tile
+        {
+            xy = 3x1,
+
+            box
+            {
+                translate = 1021x933x32,
+                rotate = -1800000x-197x-1800000,
+                min = -4077x0x-3971,
+                max = 4077x3865x3971,
+            }
+
+            box
+            {
+                translate = 527x4374x-4484,
+                rotate = -1800000x-197x-1800000,
+                min = -4131x0x-693,
+                max = 4131x2214x693,
+            }
+
+            box
+            {
+                translate = 878x4608x3318,
+                rotate = -1800000x-197x-1800000,
+                min = -4282x0x-672,
+                max = 4282x1949x672,
+            }
+
+            box
+            {
+                translate = 2064x5396x-954,
+                rotate = -1800000x-197x-1565741,
+                min = -1153x0x-3225,
+                max = 1153x2700x3225,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_12 */
+        tile
+        {
+            xy = 4x1,
+
+            box
+            {
+                translate = 78x0x-3906,
+                rotate = 0x0x0,
+                min = -5000x0x-1796,
+                max = 5000x8547x1796,
+            }
+
+            box
+            {
+                translate = 4062x0x-1210,
+                rotate = 0x0x0,
+                min = -1015x0x-4492,
+                max = 1015x6378x4492,
+            }
+
+            box
+            {
+                translate = -3983x0x-1171,
+                rotate = 0x0x0,
+                min = -937x0x-4531,
+                max = 937x6378x4531,
+            }
+
+            box
+            {
+                translate = 78x0x-1171,
+                rotate = 0x0x0,
+                min = -5000x0x-4531,
+                max = 5000x5114x4531,
+            }
+
+            properties
+            {
+                Surface = 20,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_13 */
+        tile
+        {
+            xy = 5x1,
+
+            box
+            {
+                translate = -3260x0x-410,
+                rotate = 1799854x899802x-1799854,
+                min = -4536x0x-1635,
+                max = 4536x8547x1635,
+            }
+
+            box
+            {
+                translate = -664x0x-4025,
+                rotate = 1799854x899802x-1799854,
+                min = -928x0x-4149,
+                max = 928x6551x4149,
+            }
+
+            box
+            {
+                translate = -664x0x3942,
+                rotate = 1799854x899802x-1799854,
+                min = -936x0x-4141,
+                max = 936x6549x4141,
+            }
+
+            box
+            {
+                translate = -858x0x400,
+                rotate = 1799854x899802x-1799854,
+                min = -4536x0x-4531,
+                max = 4536x4420x4531,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_14 */
+        tile
+        {
+            xy = 6x1,
+
+            box
+            {
+                translate = -105x0x2947,
+                rotate = -1800000x-197x-1800000,
+                min = -4536x0x-1635,
+                max = 4536x8547x1635,
+            }
+
+            box
+            {
+                translate = -3528x0x621,
+                rotate = -1800000x-197x-1800000,
+                min = -928x0x-4149,
+                max = 928x6378x4149,
+            }
+
+            box
+            {
+                translate = 3498x0x351,
+                rotate = -1800000x-197x-1800000,
+                min = -936x0x-4141,
+                max = 936x6378x4141,
+            }
+
+            box
+            {
+                translate = 400x0x545,
+                rotate = -1800000x-197x-1800000,
+                min = -4536x0x-4531,
+                max = 4536x4420x4531,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_15 */
+        tile
+        {
+            xy = 7x1,
+
+            box
+            {
+                translate = 2947x0x-400,
+                rotate = 0x-899802x0,
+                min = -4536x0x-1635,
+                max = 4536x8547x1635,
+            }
+
+            box
+            {
+                translate = 445x0x3350,
+                rotate = 0x-899802x0,
+                min = -776x0x-4149,
+                max = 776x6378x4149,
+            }
+
+            box
+            {
+                translate = 441x0x-3982,
+                rotate = 0x-899802x0,
+                min = -936x0x-4141,
+                max = 936x6378x4141,
+            }
+
+            box
+            {
+                translate = 545x0x-400,
+                rotate = 0x-899802x0,
+                min = -4536x0x-4531,
+                max = 4536x4420x4531,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_16 */
+        tile
+        {
+            xy = 0x2,
+
+            box
+            {
+                translate = 370x4317x705,
+                rotate = -250000x0x0,
+                min = -2325x0x-2573,
+                max = 2325x1103x2573,
+            }
+
+            box
+            {
+                translate = 372x4475x-1586,
+                rotate = -250000x0x0,
+                min = -2325x0x-497,
+                max = 2325x6065x497,
+            }
+
+            box
+            {
+                translate = -1465x1978x4353,
+                rotate = -250000x0x0,
+                min = -264x0x-238,
+                max = 264x3657x238,
+            }
+
+            box
+            {
+                translate = 2440x1978x4353,
+                rotate = -250000x0x0,
+                min = -264x0x-238,
+                max = 264x3669x238,
+            }
+
+            box
+            {
+                translate = 2440x165x464,
+                rotate = -250000x0x0,
+                min = -264x0x-272,
+                max = 264x3657x272,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_17 */
+        tile
+        {
+            xy = 1x2,
+
+            box
+            {
+                translate = 724x4372x-71,
+                rotate = 0x0x250000,
+                min = -2573x0x-2325,
+                max = 2573x1103x2325,
+            }
+
+            box
+            {
+                translate = -1586x4517x-50,
+                rotate = 0x0x250000,
+                min = -497x0x-2325,
+                max = 497x6065x2325,
+            }
+
+            box
+            {
+                translate = 468x213x1998,
+                rotate = 0x0x250000,
+                min = -310x0x-238,
+                max = 310x3657x238,
+            }
+
+            box
+            {
+                translate = 4372x2033x2002,
+                rotate = 0x0x250000,
+                min = -264x0x-237,
+                max = 264x3665x237,
+            }
+
+            box
+            {
+                translate = 4372x2033x-1852,
+                rotate = 0x0x250000,
+                min = -264x0x-238,
+                max = 264x3657x238,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_18 */
+        tile
+        {
+            xy = 2x2,
+
+            box
+            {
+                translate = 212x4182x189,
+                rotate = 150000x0x0,
+                min = -2325x0x-2573,
+                max = 2325x1103x2573,
+            }
+
+            box
+            {
+                translate = 260x4705x2530,
+                rotate = 150000x0x0,
+                min = -2373x0x-425,
+                max = 2373x6412x425,
+            }
+
+            box
+            {
+                translate = 2377x77x1360,
+                rotate = 150000x0x0,
+                min = -264x0x-377,
+                max = 264x3657x377,
+            }
+
+            box
+            {
+                translate = 2276x1235x-2960,
+                rotate = 150000x0x0,
+                min = -264x0x-238,
+                max = 264x3669x238,
+            }
+
+            box
+            {
+                translate = -1743x77x1363,
+                rotate = 150000x0x0,
+                min = -302x0x-314,
+                max = 302x3657x314,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_19 */
+        tile
+        {
+            xy = 3x2,
+
+            box
+            {
+                translate = 248x4148x370,
+                rotate = 0x0x-150000,
+                min = -2573x0x-2325,
+                max = 2573x1103x2325,
+            }
+
+            box
+            {
+                translate = 2530x4686x227,
+                rotate = 0x0x-150000,
+                min = -425x0x-2373,
+                max = 425x6412x2373,
+            }
+
+            box
+            {
+                translate = 1522x15x-1685,
+                rotate = 0x0x-150000,
+                min = -238x0x-264,
+                max = 238x3657x264,
+            }
+
+            box
+            {
+                translate = -2525x1099x2439,
+                rotate = 0x0x-150000,
+                min = -238x0x-264,
+                max = 238x3669x264,
+            }
+
+            box
+            {
+                translate = 1364x57x2401,
+                rotate = 0x0x-150000,
+                min = -314x0x-302,
+                max = 314x3657x302,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_20 */
+        tile
+        {
+            xy = 4x2,
+
+            box
+            {
+                translate = -165x0x-262,
+                rotate = 0x-899802x0,
+                min = -4144x0x-4284,
+                max = 4144x4809x4284,
+            }
+
+            box
+            {
+                translate = -129x4412x-3043,
+                rotate = 0x-899802x0,
+                min = -1568x0x-5000,
+                max = 1568x3836x5000,
+            }
+
+            box
+            {
+                translate = 3850x4350x1210,
+                rotate = 0x-899802x0,
+                min = -2671x0x-850,
+                max = 2671x2100x850,
+            }
+
+            box
+            {
+                translate = -4011x4350x1184,
+                rotate = 0x-899802x0,
+                min = -2874x0x-850,
+                max = 2874x2100x850,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_21 */
+        tile
+        {
+            xy = 5x2,
+
+            box
+            {
+                translate = -729x0x0,
+                rotate = 0x0x0,
+                min = -4347x0x-4284,
+                max = 4347x4809x4284,
+            }
+
+            box
+            {
+                translate = -3413x4784x0,
+                rotate = 0x0x0,
+                min = -1698x0x-4555,
+                max = 1698x4147x4555,
+            }
+
+            box
+            {
+                translate = 943x4816x-3676,
+                rotate = 0x0x0,
+                min = -2671x0x-850,
+                max = 2671x2100x850,
+            }
+
+            box
+            {
+                translate = 736x4815x3942,
+                rotate = 0x0x0,
+                min = -2874x0x-614,
+                max = 2874x2100x614,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_22 */
+        tile
+        {
+            xy = 6x2,
+
+            box
+            {
+                translate = 0x0x685,
+                rotate = 1799854x899802x-1799854,
+                min = -4144x0x-4284,
+                max = 4144x4809x4284,
+            }
+
+            box
+            {
+                translate = 24x4412x3171,
+                rotate = 1799854x899802x-1799854,
+                min = -1568x0x-4550,
+                max = 1568x3836x4550,
+            }
+
+            box
+            {
+                translate = -3380x4350x-935,
+                rotate = 1799854x899802x-1799854,
+                min = -2671x0x-850,
+                max = 2671x2100x850,
+            }
+
+            box
+            {
+                translate = 3579x4523x-846,
+                rotate = 1799854x899802x-1799854,
+                min = -2874x0x-850,
+                max = 2874x2100x850,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_23 */
+        tile
+        {
+            xy = 7x2,
+
+            box
+            {
+                translate = 261x0x-392,
+                rotate = -1800000x-197x-1800000,
+                min = -4144x0x-4173,
+                max = 4144x4809x4173,
+            }
+
+            box
+            {
+                translate = 2915x4411x-397,
+                rotate = -1800000x-197x-1800000,
+                min = -2073x0x-4139,
+                max = 2073x3836x4139,
+            }
+
+            box
+            {
+                translate = -1211x4350x3455,
+                rotate = -1800000x-197x-1800000,
+                min = -2671x0x-850,
+                max = 2671x2100x850,
+            }
+
+            box
+            {
+                translate = -1184x4350x-3727,
+                rotate = -1800000x-197x-1800000,
+                min = -2874x0x-850,
+                max = 2874x2100x850,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_24 */
+        tile
+        {
+            xy = 0x3,
+
+            box
+            {
+                translate = 17x933x425,
+                rotate = 0x-899802x0,
+                min = -3689x0x-3307,
+                max = 3689x3669x3307,
+            }
+
+            box
+            {
+                translate = 120x0x-30,
+                rotate = 0x-899802x0,
+                min = -3845x0x-4124,
+                max = 3845x1262x4124,
+            }
+
+            box
+            {
+                translate = -4875x933x-323,
+                rotate = 0x-899802x0,
+                min = -3990x0x-1065,
+                max = 3990x4826x1065,
+            }
+
+            box
+            {
+                translate = 3233x933x-323,
+                rotate = 0x-899802x0,
+                min = -3990x0x-1065,
+                max = 3990x5036x1065,
+            }
+
+            box
+            {
+                translate = -544x0x-3344,
+                rotate = 0x-899802x0,
+                min = -1655x0x-4182,
+                max = 1655x7881x4182,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_25 */
+        tile
+        {
+            xy = 1x3,
+
+            box
+            {
+                translate = -24x933x-688,
+                rotate = 0x0x0,
+                min = -3689x0x-3307,
+                max = 3689x3669x3307,
+            }
+
+            box
+            {
+                translate = 183x0x-85,
+                rotate = 0x0x0,
+                min = -3845x0x-4279,
+                max = 3845x1262x4279,
+            }
+
+            box
+            {
+                translate = -325x933x3492,
+                rotate = 0x0x0,
+                min = -3990x0x-1065,
+                max = 3990x5279x1065,
+            }
+
+            box
+            {
+                translate = -325x933x-5048,
+                rotate = 0x0x0,
+                min = -3990x0x-1065,
+                max = 3990x4804x1065,
+            }
+
+            box
+            {
+                translate = -3503x0x-1107,
+                rotate = 0x0x0,
+                min = -1655x0x-4182,
+                max = 1655x7881x4182,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_26 */
+        tile
+        {
+            xy = 2x3,
+
+            box
+            {
+                translate = -13x0x516,
+                rotate = 0x-899802x0,
+                min = -3880x0x-4293,
+                max = 3880x1289x4293,
+            }
+
+            box
+            {
+                translate = -3601x1292x406,
+                rotate = 0x-899802x0,
+                min = -4462x0x-1402,
+                max = 4462x5207x1402,
+            }
+
+            box
+            {
+                translate = 3608x1292x414,
+                rotate = 0x-899802x0,
+                min = -4463x0x-1402,
+                max = 4463x4884x1402,
+            }
+
+            box
+            {
+                translate = -223x1301x516,
+                rotate = 0x-899802x0,
+                min = -3880x0x-4084,
+                max = 3880x3044x4084,
+            }
+
+            box
+            {
+                translate = -972x4344x2728,
+                rotate = 0x-899802x0,
+                min = -1668x0x-4084,
+                max = 1668x3044x4084,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_27 */
+        tile
+        {
+            xy = 3x3,
+
+            box
+            {
+                translate = 829x0x46,
+                rotate = 0x0x0,
+                min = -3880x0x-4084,
+                max = 3880x1289x4084,
+            }
+
+            box
+            {
+                translate = 107x1292x2816,
+                rotate = 0x0x0,
+                min = -4462x0x-1402,
+                max = 4462x4282x1402,
+            }
+
+            box
+            {
+                translate = 375x1292x-3998,
+                rotate = 0x0x0,
+                min = -4463x0x-1402,
+                max = 4463x4884x1402,
+            }
+
+            box
+            {
+                translate = 680x1301x223,
+                rotate = 0x0x0,
+                min = -3880x0x-4084,
+                max = 3880x3044x4084,
+            }
+
+            box
+            {
+                translate = 2875x4344x-806,
+                rotate = 0x0x0,
+                min = -1668x0x-4084,
+                max = 1668x3044x4084,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_28 */
+        tile
+        {
+            xy = 4x3,
+
+            box
+            {
+                translate = 44x1004x587,
+                rotate = 0x0x0,
+                min = -3123x0x-3486,
+                max = 3123x3431x3486,
+            }
+
+            box
+            {
+                translate = -3889x1004x-66,
+                rotate = 0x0x0,
+                min = -789x0x-4141,
+                max = 789x5148x4141,
+            }
+
+            box
+            {
+                translate = 3489x802x-309,
+                rotate = 0x0x0,
+                min = -789x0x-3898,
+                max = 789x5125x3898,
+            }
+
+            box
+            {
+                translate = 58x4540x-1986,
+                rotate = 0x0x0,
+                min = -3330x0x-910,
+                max = 3330x3658x910,
+            }
+
+            box
+            {
+                translate = -201x2267x-3808,
+                rotate = 0x0x0,
+                min = -4494x0x-910,
+                max = 4494x3658x910,
+            }
+
+            box
+            {
+                translate = -3933x0x3937,
+                rotate = 0x0x0,
+                min = -343x0x-217,
+                max = 343x996x217,
+            }
+
+            box
+            {
+                translate = 4189x0x3869,
+                rotate = 0x0x0,
+                min = -343x0x-283,
+                max = 343x996x283,
+            }
+
+            box
+            {
+                translate = 4435x0x-3450,
+                rotate = 0x0x0,
+                min = -267x0x-283,
+                max = 267x996x283,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_29 */
+        tile
+        {
+            xy = 5x3,
+
+            box
+            {
+                translate = -737x1004x-44,
+                rotate = 1799854x899802x-1799854,
+                min = -3123x0x-3486,
+                max = 3123x3431x3486,
+            }
+
+            box
+            {
+                translate = -1399x558x3745,
+                rotate = 1799854x899802x-1799854,
+                min = -789x0x-4141,
+                max = 789x5148x4141,
+            }
+
+            box
+            {
+                translate = -1525x834x-4371,
+                rotate = 1799854x899802x-1799854,
+                min = -695x0x-4108,
+                max = 695x5125x4108,
+            }
+
+            box
+            {
+                translate = -3235x4241x108,
+                rotate = 1799854x899802x-1799854,
+                min = -3429x0x-910,
+                max = 3429x3658x910,
+            }
+
+            box
+            {
+                translate = -4988x1952x-630,
+                rotate = 1799854x899802x-1799854,
+                min = -4494x0x-910,
+                max = 4494x3658x910,
+            }
+
+            box
+            {
+                translate = -4696x0x4440,
+                rotate = 1799854x899802x-1799854,
+                min = -270x0x-265,
+                max = 270x996x265,
+            }
+
+            box
+            {
+                translate = 2620x0x4182,
+                rotate = 1799854x899802x-1799854,
+                min = -326x0x-283,
+                max = 326x996x283,
+            }
+
+            box
+            {
+                translate = 2655x0x-3965,
+                rotate = 1799854x899802x-1799854,
+                min = -267x0x-334,
+                max = 267x996x334,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_30 */
+        tile
+        {
+            xy = 6x3,
+
+            box
+            {
+                translate = -44x1003x-56,
+                rotate = -1800000x-197x-1800000,
+                min = -3123x0x-3486,
+                max = 3123x3431x3486,
+            }
+
+            box
+            {
+                translate = 3543x1002x206,
+                rotate = -1800000x-197x-1800000,
+                min = -789x0x-4141,
+                max = 789x5148x4141,
+            }
+
+            box
+            {
+                translate = -4372x1204x490,
+                rotate = -1800000x-197x-1800000,
+                min = -695x0x-4108,
+                max = 695x5125x4108,
+            }
+
+            box
+            {
+                translate = -779x4041x1740,
+                rotate = -1800000x-197x-1800000,
+                min = -3617x0x-910,
+                max = 3617x3658x910,
+            }
+
+            box
+            {
+                translate = 201x2483x4050,
+                rotate = -1800000x-197x-1800000,
+                min = -4494x0x-910,
+                max = 4494x3658x910,
+            }
+
+            box
+            {
+                translate = 3935x0x4078,
+                rotate = -1800000x-197x-1800000,
+                min = -343x0x-265,
+                max = 343x996x265,
+            }
+
+            box
+            {
+                translate = 4245x0x-3194,
+                rotate = -1800000x-197x-1800000,
+                min = -261x0x-283,
+                max = 261x996x283,
+            }
+
+            box
+            {
+                translate = -4293x0x4138,
+                rotate = -1800000x-197x-1800000,
+                min = -267x0x-334,
+                max = 267x996x334,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_31 */
+        tile
+        {
+            xy = 7x3,
+
+            box
+            {
+                translate = -36x1004x44,
+                rotate = 0x-899802x0,
+                min = -3123x0x-3486,
+                max = 3123x3431x3486,
+            }
+
+            box
+            {
+                translate = 502x1439x-3970,
+                rotate = 0x-899802x0,
+                min = -789x0x-4141,
+                max = 789x5148x4141,
+            }
+
+            box
+            {
+                translate = 206x1238x3902,
+                rotate = 0x-899802x0,
+                min = -695x0x-3898,
+                max = 695x5125x3898,
+            }
+
+            box
+            {
+                translate = 1984x4041x-516,
+                rotate = 0x-899802x0,
+                min = -3617x0x-910,
+                max = 3617x3658x910,
+            }
+
+            box
+            {
+                translate = 3737x2699x-201,
+                rotate = 0x-899802x0,
+                min = -4494x0x-910,
+                max = 4494x3658x910,
+            }
+
+            box
+            {
+                translate = 4359x0x-4086,
+                rotate = 0x-899802x0,
+                min = -343x0x-265,
+                max = 343x996x265,
+            }
+
+            box
+            {
+                translate = -3308x0x4131,
+                rotate = 0x-899802x0,
+                min = -261x0x-283,
+                max = 261x996x283,
+            }
+
+            box
+            {
+                translate = 4295x0x4118,
+                rotate = 0x-899802x0,
+                min = -267x0x-334,
+                max = 267x996x334,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_32 */
+        tile
+        {
+            xy = 0x4,
+
+            box
+            {
+                translate = 83x1553x-2188,
+                rotate = 0x-899802x0,
+                min = -2663x0x-3046,
+                max = 2663x3189x3046,
+            }
+
+            box
+            {
+                translate = -2537x4744x-2050,
+                rotate = 0x-899802x0,
+                min = -2500x0x-585,
+                max = 2500x1505x585,
+            }
+
+            box
+            {
+                translate = 2740x4720x-2186,
+                rotate = 0x-899802x0,
+                min = -2365x0x-376,
+                max = 2365x1603x376,
+            }
+
+            box
+            {
+                translate = 78x1274x-4676,
+                rotate = 0x-899802x0,
+                min = -957x0x-3281,
+                max = 957x9824x3281,
+            }
+
+            box
+            {
+                translate = -2324x0x620,
+                rotate = 0x-899802x0,
+                min = -230x0x-252,
+                max = 230x1658x252,
+            }
+
+            box
+            {
+                translate = 3058x0x398,
+                rotate = 0x-899802x0,
+                min = -256x0x-233,
+                max = 256x1658x233,
+            }
+
+            box
+            {
+                translate = 3134x0x-3580,
+                rotate = 0x-899802x0,
+                min = -233x0x-241,
+                max = 233x1658x241,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_33 */
+        tile
+        {
+            xy = 1x4,
+
+            box
+            {
+                translate = -1697x1553x-84,
+                rotate = 0x0x0,
+                min = -2343x0x-3046,
+                max = 2343x3189x3046,
+            }
+
+            box
+            {
+                translate = -2421x4744x2538,
+                rotate = 0x0x0,
+                min = -2500x0x-585,
+                max = 2500x1505x585,
+            }
+
+            box
+            {
+                translate = -1941x4720x-2636,
+                rotate = 0x0x0,
+                min = -2500x0x-586,
+                max = 2500x1786x586,
+            }
+
+            box
+            {
+                translate = -4363x0x-78,
+                rotate = 0x0x0,
+                min = -957x0x-3281,
+                max = 957x11099x3281,
+            }
+
+            box
+            {
+                translate = 301x0x2660,
+                rotate = 0x0x0,
+                min = -312x0x-322,
+                max = 312x1658x322,
+            }
+
+            box
+            {
+                translate = 656x0x-2622,
+                rotate = 0x0x0,
+                min = -312x0x-322,
+                max = 312x1658x322,
+            }
+
+            box
+            {
+                translate = -3567x0x2791,
+                rotate = 0x0x0,
+                min = -312x0x-322,
+                max = 312x1658x322,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_34 */
+        tile
+        {
+            xy = 2x4,
+
+            box
+            {
+                translate = 606x1553x1262,
+                rotate = 1799854x899802x-1799854,
+                min = -2663x0x-3046,
+                max = 2663x3189x3046,
+            }
+
+            box
+            {
+                translate = 3055x4744x1160,
+                rotate = 1799854x899802x-1799854,
+                min = -2500x0x-585,
+                max = 2500x1505x585,
+            }
+
+            box
+            {
+                translate = 712x1274x4032,
+                rotate = 1799854x899802x-1799854,
+                min = -957x0x-3281,
+                max = 957x9824x3281,
+            }
+
+            box
+            {
+                translate = 3583x0x-172,
+                rotate = 1799854x899802x-1799854,
+                min = -230x0x-252,
+                max = 230x1658x252,
+            }
+
+            box
+            {
+                translate = -1905x0x3858,
+                rotate = 1799854x899802x-1799854,
+                min = -256x0x-233,
+                max = 256x1658x233,
+            }
+
+            box
+            {
+                translate = 3402x0x3730,
+                rotate = 1799854x899802x-1799854,
+                min = -233x0x-241,
+                max = 233x1658x241,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_35 */
+        tile
+        {
+            xy = 3x4,
+
+            box
+            {
+                translate = 1263x1553x-47,
+                rotate = 1799998x-197x1800000,
+                min = -2663x0x-3046,
+                max = 2663x3189x3046,
+            }
+
+            box
+            {
+                translate = 1097x4744x2411,
+                rotate = 1799998x-197x1800000,
+                min = -2500x0x-585,
+                max = 2500x1505x585,
+            }
+
+            box
+            {
+                translate = 4032x1274x19,
+                rotate = 1799998x-197x1800000,
+                min = -957x0x-3281,
+                max = 957x9824x3281,
+            }
+
+            box
+            {
+                translate = -283x0x2825,
+                rotate = 1799998x-197x1800000,
+                min = -230x0x-252,
+                max = 230x1658x252,
+            }
+
+            box
+            {
+                translate = 3588x0x2633,
+                rotate = 1799998x-197x1800000,
+                min = -256x0x-233,
+                max = 256x1658x233,
+            }
+
+            box
+            {
+                translate = 3730x0x-2666,
+                rotate = 1799998x-197x1800000,
+                min = -233x0x-241,
+                max = 233x1658x241,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_36 */
+        tile
+        {
+            xy = 4x4,
+
+            box
+            {
+                translate = -57x3659x-1296,
+                rotate = -250000x0x0,
+                min = -2350x0x-301,
+                max = 2350x7173x301,
+            }
+
+            box
+            {
+                translate = 1759x174x60,
+                rotate = -250000x0x0,
+                min = -234x0x-326,
+                max = 234x3736x326,
+            }
+
+            box
+            {
+                translate = -2165x1964x3899,
+                rotate = -250000x0x0,
+                min = -234x0x-234,
+                max = 234x3732x234,
+            }
+
+            box
+            {
+                translate = 1761x1965x3902,
+                rotate = -250000x0x0,
+                min = -234x0x-234,
+                max = 234x3731x234,
+            }
+
+            box
+            {
+                translate = 0x4554x615,
+                rotate = -250000x0x0,
+                min = -2337x0x-2432,
+                max = 2337x1402x2432,
+            }
+
+            properties
+            {
+                Surface = 21,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_37 */
+        tile
+        {
+            xy = 5x4,
+
+            box
+            {
+                translate = -1247x3533x-79,
+                rotate = 0x0x250000,
+                min = -301x0x-2350,
+                max = 301x7289x2350,
+            }
+
+            box
+            {
+                translate = 144x207x1903,
+                rotate = 0x0x250000,
+                min = -326x0x-234,
+                max = 326x3604x234,
+            }
+
+            box
+            {
+                translate = 4086x2045x1919,
+                rotate = 0x0x250000,
+                min = -234x0x-234,
+                max = 234x3611x234,
+            }
+
+            box
+            {
+                translate = 3880x1949x-2209,
+                rotate = 0x0x250000,
+                min = -234x0x-234,
+                max = 234x3604x234,
+            }
+
+            box
+            {
+                translate = 648x4522x-75,
+                rotate = 0x0x250000,
+                min = -2432x0x-2337,
+                max = 2432x1121x2337,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_38 */
+        tile
+        {
+            xy = 6x4,
+
+            box
+            {
+                translate = 177x3800x2478,
+                rotate = 150000x0x0,
+                min = -2426x0x-301,
+                max = 2426x7075x301,
+            }
+
+            box
+            {
+                translate = -2023x89x1475,
+                rotate = 150000x0x0,
+                min = -234x0x-326,
+                max = 234x3835x326,
+            }
+
+            box
+            {
+                translate = 2136x102x1427,
+                rotate = 150000x0x0,
+                min = -238x0x-377,
+                max = 238x3732x377,
+            }
+
+            box
+            {
+                translate = 2213x1202x-2679,
+                rotate = 150000x0x0,
+                min = -234x0x-234,
+                max = 234x3731x234,
+            }
+
+            box
+            {
+                translate = -108x4295x-226,
+                rotate = 150000x0x0,
+                min = -2337x0x-2432,
+                max = 2337x1402x2432,
+            }
+
+            properties
+            {
+                Surface = 20,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_39 */
+        tile
+        {
+            xy = 7x4,
+
+            box
+            {
+                translate = 2453x3641x159,
+                rotate = 0x0x-150000,
+                min = -301x0x-2426,
+                max = 301x7173x2426,
+            }
+
+            box
+            {
+                translate = 1535x24x2360,
+                rotate = 0x0x-150000,
+                min = -326x0x-234,
+                max = 326x3736x234,
+            }
+
+            box
+            {
+                translate = 1554x18x-2039,
+                rotate = 0x0x-150000,
+                min = -234x0x-234,
+                max = 234x3732x234,
+            }
+
+            box
+            {
+                translate = -2356x1066x2362,
+                rotate = 0x0x-150000,
+                min = -234x0x-234,
+                max = 234x3731x234,
+            }
+
+            box
+            {
+                translate = 166x3717x0,
+                rotate = 0x0x-150000,
+                min = -2432x0x-2337,
+                max = 2432x1402x2337,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_40 */
+        tile
+        {
+            xy = 0x5,
+
+            box
+            {
+                translate = 0x786x3432,
+                rotate = -250000x0x0,
+                min = -3000x0x-3000,
+                max = 4000x200x4000,
+            }
+
+            box
+            {
+                translate = 0x786x3432,
+                rotate = -250000x0x0,
+                min = -2200x0x2500,
+                max = -1800x3200x3000,
+            }
+
+            box
+            {
+                translate = 0x786x3432,
+                rotate = -250000x0x0,
+                min = 2100x0x2000,
+                max = 2600x3200x2500,
+            }
+
+            box
+            {
+                translate = 0x786x3432,
+                rotate = -250000x0x0,
+                min = 2100x0x-2000,
+                max = 2600x3200x-1500,
+            }
+
+            box
+            {
+                translate = 0x786x3432,
+                rotate = -250000x0x0,
+                min = -3200x3200x-2000,
+                max = 3000x4800x3000,
+            }
+
+            box
+            {
+                translate = 0x786x3432,
+                rotate = -250000x0x0,
+                min = -3000x4800x-3500,
+                max = 3000x11500x-1500,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_41 */
+        tile
+        {
+            xy = 1x5,
+
+            box
+            {
+                translate = 3432x753x0,
+                rotate = 0x0x250000,
+                min = -3000x0x-3000,
+                max = 4000x200x4000,
+            }
+
+            box
+            {
+                translate = 3432x753x0,
+                rotate = 0x0x250000,
+                min = -1700x0x2700,
+                max = -1200x3200x3000,
+            }
+
+            box
+            {
+                translate = 3432x753x0,
+                rotate = 0x0x250000,
+                min = 2200x0x2700,
+                max = 2700x3200x3000,
+            }
+
+            box
+            {
+                translate = 3432x753x0,
+                rotate = 0x0x250000,
+                min = 2200x0x-2300,
+                max = 2700x3200x-2000,
+            }
+
+            box
+            {
+                translate = 3432x753x0,
+                rotate = 0x0x250000,
+                min = -2000x3200x-3200,
+                max = 3000x4800x3000,
+            }
+
+            box
+            {
+                translate = 3432x753x0,
+                rotate = 0x0x250000,
+                min = -3500x4800x-3000,
+                max = -1500x11500x3000,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_42 */
+        tile
+        {
+            xy = 2x5,
+
+            box
+            {
+                translate = 0x684x-2240,
+                rotate = 150000x0x0,
+                min = -3000x0x-3000,
+                max = 4000x200x4000,
+            }
+
+            box
+            {
+                translate = 0x684x-2240,
+                rotate = 150000x0x0,
+                min = -2500x0x2000,
+                max = -2000x3200x2500,
+            }
+
+            box
+            {
+                translate = 0x684x-2240,
+                rotate = 150000x0x0,
+                min = 2300x0x2000,
+                max = 2800x3200x2500,
+            }
+
+            box
+            {
+                translate = 0x684x-2240,
+                rotate = 150000x0x0,
+                min = 2300x0x-1900,
+                max = 2800x3200x-1400,
+            }
+
+            box
+            {
+                translate = 0x684x-2240,
+                rotate = 150000x0x0,
+                min = -3000x3200x-3200,
+                max = 3000x4800x3000,
+            }
+
+            box
+            {
+                translate = 0x684x-2240,
+                rotate = 150000x0x0,
+                min = -3000x4800x1900,
+                max = 3000x11500x4000,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_43 */
+        tile
+        {
+            xy = 3x5,
+
+            box
+            {
+                translate = -2240x643x0,
+                rotate = 0x0x-150000,
+                min = -3000x0x-3000,
+                max = 4000x200x4000,
+            }
+
+            box
+            {
+                translate = -2240x643x0,
+                rotate = 0x0x-150000,
+                min = -2000x0x2300,
+                max = -1500x3200x2800,
+            }
+
+            box
+            {
+                translate = -2240x643x0,
+                rotate = 0x0x-150000,
+                min = 2000x0x2300,
+                max = 2500x3200x2800,
+            }
+
+            box
+            {
+                translate = -2240x643x0,
+                rotate = 0x0x-150000,
+                min = 2000x0x-2500,
+                max = 2500x3200x-2000,
+            }
+
+            box
+            {
+                translate = -2240x643x0,
+                rotate = 0x0x-150000,
+                min = -3200x3200x-3000,
+                max = 3000x4800x3000,
+            }
+
+            box
+            {
+                translate = -2240x643x0,
+                rotate = 0x0x-150000,
+                min = 1800x4800x-3000,
+                max = 4000x11500x3000,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_44 */
+        tile
+        {
+            xy = 4x5,
+
+            box
+            {
+                translate = 0x4190x299,
+                rotate = -250000x0x0,
+                min = -2517x0x-2552,
+                max = 2517x1015x2552,
+            }
+
+            box
+            {
+                translate = 159x6278x-2920,
+                rotate = -250000x0x0,
+                min = -2344x0x-317,
+                max = 2344x3296x317,
+            }
+
+            box
+            {
+                translate = 2160x1877x3574,
+                rotate = -250000x0x0,
+                min = -328x0x-309,
+                max = 328x3473x309,
+            }
+
+            box
+            {
+                translate = -1922x1885x3592,
+                rotate = -250000x0x0,
+                min = -328x0x-309,
+                max = 328x3473x309,
+            }
+
+            box
+            {
+                translate = 2159x162x-102,
+                rotate = -250000x0x0,
+                min = -328x0x-309,
+                max = 328x6653x309,
+            }
+
+            box
+            {
+                translate = -1888x163x-101,
+                rotate = -250000x0x0,
+                min = -328x0x-309,
+                max = 328x6653x309,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_45 */
+        tile
+        {
+            xy = 5x5,
+
+            box
+            {
+                translate = 236x3716x164,
+                rotate = 0x0x250000,
+                min = -2391x0x-2352,
+                max = 2391x1203x2352,
+            }
+
+            box
+            {
+                translate = -3123x6210x207,
+                rotate = 0x0x250000,
+                min = -317x0x-2344,
+                max = 317x2815x2344,
+            }
+
+            box
+            {
+                translate = 3381x1904x-1868,
+                rotate = 0x0x250000,
+                min = -309x0x-328,
+                max = 309x3473x328,
+            }
+
+            box
+            {
+                translate = 3382x1905x2192,
+                rotate = 0x0x250000,
+                min = -309x0x-328,
+                max = 309x3473x328,
+            }
+
+            box
+            {
+                translate = -310x183x-1841,
+                rotate = 0x0x250000,
+                min = -309x0x-328,
+                max = 309x6653x328,
+            }
+
+            box
+            {
+                translate = -310x183x2194,
+                rotate = 0x0x250000,
+                min = -309x0x-328,
+                max = 309x6653x328,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_46 */
+        tile
+        {
+            xy = 6x5,
+
+            box
+            {
+                translate = 540x3949x598,
+                rotate = 150000x0x0,
+                min = -2348x0x-2412,
+                max = 2348x1010x2412,
+            }
+
+            box
+            {
+                translate = -1456x74x1756,
+                rotate = 150000x0x0,
+                min = -307x0x-320,
+                max = 307x9583x320,
+            }
+
+            box
+            {
+                translate = 2603x72x1763,
+                rotate = 150000x0x0,
+                min = -325x0x-311,
+                max = 325x9680x311,
+            }
+
+            box
+            {
+                translate = 575x6335x3441,
+                rotate = 150000x0x0,
+                min = -2345x0x-320,
+                max = 2345x3285x320,
+            }
+
+            box
+            {
+                translate = 2663x1048x-1881,
+                rotate = 150000x0x0,
+                min = -241x0x-310,
+                max = 241x3459x310,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_47 */
+        tile
+        {
+            xy = 7x5,
+
+            box
+            {
+                translate = 754x3706x-39,
+                rotate = 0x0x-150000,
+                min = -2215x0x-2341,
+                max = 2215x1612x2341,
+            }
+
+            box
+            {
+                translate = 3441x6469x-37,
+                rotate = 0x0x-150000,
+                min = -317x0x-2344,
+                max = 317x3296x2344,
+            }
+
+            box
+            {
+                translate = -1992x1031x1969,
+                rotate = 0x0x-150000,
+                min = -309x0x-328,
+                max = 309x3473x328,
+            }
+
+            box
+            {
+                translate = -2626x1200x-2053,
+                rotate = 0x0x-150000,
+                min = -309x0x-328,
+                max = 309x3473x328,
+            }
+
+            box
+            {
+                translate = 1662x51x1978,
+                rotate = 0x0x-150000,
+                min = -309x0x-328,
+                max = 309x6653x328,
+            }
+
+            box
+            {
+                translate = 1781x20x-2048,
+                rotate = 0x0x-150000,
+                min = -309x0x-328,
+                max = 309x6653x328,
+            }
+
+            properties
+            {
+                Surface = 20,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_52 */
+        tile
+        {
+            xy = 4x6,
+
+            box
+            {
+                translate = 0x1817x-153,
+                rotate = 0x-899802x0,
+                min = -3456x0x-4223,
+                max = 3456x2678x4223,
+            }
+
+            box
+            {
+                translate = -8x4204x-4230,
+                rotate = 0x-899802x0,
+                min = -626x0x-4223,
+                max = 626x6733x4223,
+            }
+
+            box
+            {
+                translate = -3794x4503x-152,
+                rotate = 0x-899802x0,
+                min = -3456x0x-723,
+                max = 3456x2991x723,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_53 */
+        tile
+        {
+            xy = 5x6,
+
+            box
+            {
+                translate = -506x1817x362,
+                rotate = 0x0x0,
+                min = -3183x0x-4223,
+                max = 3183x2678x4223,
+            }
+
+            box
+            {
+                translate = -4308x4498x362,
+                rotate = 0x0x0,
+                min = -626x0x-4223,
+                max = 626x6733x4223,
+            }
+
+            box
+            {
+                translate = -506x4497x-3797,
+                rotate = 0x0x0,
+                min = -3183x0x-861,
+                max = 3183x2678x861,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_54 */
+        tile
+        {
+            xy = 6x6,
+
+            box
+            {
+                translate = 0x2504x1068,
+                rotate = 1799854x899802x-1799854,
+                min = -3456x0x-4223,
+                max = 3456x2678x4223,
+            }
+
+            box
+            {
+                translate = -4173x5189x1082,
+                rotate = 1799854x899802x-1799854,
+                min = -3456x0x-723,
+                max = 3456x2106x723,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_55 */
+        tile
+        {
+            xy = 7x6,
+
+            box
+            {
+                translate = 1068x2504x0,
+                rotate = -1800000x-197x-1800000,
+                min = -3456x0x-4223,
+                max = 3456x2678x4223,
+            }
+
+            box
+            {
+                translate = 1730x5189x-3513,
+                rotate = -1800000x-197x-1800000,
+                min = -3456x0x-723,
+                max = 3456x2505x723,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_56 */
+        tile
+        {
+            xy = 0x7,
+
+            box
+            {
+                translate = 0x1817x-466,
+                rotate = 0x-899802x0,
+                min = -3456x0x-4223,
+                max = 3456x2678x4223,
+            }
+
+            box
+            {
+                translate = -8x4204x-4542,
+                rotate = 0x-899802x0,
+                min = -626x0x-4223,
+                max = 626x6733x4223,
+            }
+
+            box
+            {
+                translate = -3794x4503x-464,
+                rotate = 0x-899802x0,
+                min = -3456x0x-723,
+                max = 3456x2991x723,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_57 */
+        tile
+        {
+            xy = 1x7,
+
+            box
+            {
+                translate = -506x1817x362,
+                rotate = 0x0x0,
+                min = -3183x0x-4223,
+                max = 3183x2678x4223,
+            }
+
+            box
+            {
+                translate = -4308x4498x362,
+                rotate = 0x0x0,
+                min = -626x0x-4223,
+                max = 626x6733x4223,
+            }
+
+            box
+            {
+                translate = -506x4497x-3797,
+                rotate = 0x0x0,
+                min = -3183x0x-861,
+                max = 3183x2678x861,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_58 */
+        tile
+        {
+            xy = 2x7,
+
+            box
+            {
+                translate = 0x2504x1068,
+                rotate = 1799854x899802x-1799854,
+                min = -3456x0x-4223,
+                max = 3456x2678x4223,
+            }
+
+            box
+            {
+                translate = -4173x5189x1082,
+                rotate = 1799854x899802x-1799854,
+                min = -3456x0x-723,
+                max = 3456x2106x723,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_59 */
+        tile
+        {
+            xy = 3x7,
+
+            box
+            {
+                translate = 1380x2504x0,
+                rotate = -1800000x-197x-1800000,
+                min = -3456x0x-4223,
+                max = 3456x2678x4223,
+            }
+
+            box
+            {
+                translate = 2042x5189x-3513,
+                rotate = -1800000x-197x-1800000,
+                min = -3456x0x-723,
+                max = 3456x2505x723,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_60 */
+        tile
+        {
+            xy = 4x7,
+
+            box
+            {
+                translate = 450x2152x-466,
+                rotate = 0x-899802x0,
+                min = -3456x0x-4223,
+                max = 3456x2481x4223,
+            }
+
+            box
+            {
+                translate = 455x4593x-4214,
+                rotate = 0x-899802x0,
+                min = -626x0x-4223,
+                max = 626x6733x4223,
+            }
+
+            box
+            {
+                translate = -3794x4503x-464,
+                rotate = 0x-899802x0,
+                min = -3456x0x-723,
+                max = 3456x2991x723,
+            }
+
+            properties
+            {
+                Surface = 19,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_61 */
+        tile
+        {
+            xy = 5x7,
+
+            box
+            {
+                translate = -748x1817x-5,
+                rotate = 0x0x0,
+                min = -3310x0x-4223,
+                max = 3310x2678x4223,
+            }
+
+            box
+            {
+                translate = -4202x4498x612,
+                rotate = 0x0x0,
+                min = -626x0x-4223,
+                max = 626x6942x4223,
+            }
+
+            box
+            {
+                translate = -388x4497x-3797,
+                rotate = 0x0x0,
+                min = -3183x0x-861,
+                max = 3183x2678x861,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_62 */
+        tile
+        {
+            xy = 6x7,
+
+            box
+            {
+                translate = 0x2504x1068,
+                rotate = 1799854x899802x-1799854,
+                min = -3456x0x-4223,
+                max = 3456x2678x4223,
+            }
+
+            box
+            {
+                translate = -4173x5189x1082,
+                rotate = 1799854x899802x-1799854,
+                min = -3456x0x-723,
+                max = 3456x2106x723,
+            }
+
+            properties
+            {
+                Surface = 21,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_02_63 */
+        tile
+        {
+            xy = 7x7,
+
+            box
+            {
+                translate = 1068x2504x0,
+                rotate = -1800000x-197x-1800000,
+                min = -3456x0x-4223,
+                max = 3456x2678x4223,
+            }
+
+            box
+            {
+                translate = 1730x5189x-3513,
+                rotate = -1800000x-197x-1800000,
+                min = -3456x0x-723,
+                max = 3456x2505x723,
+            }
+
+            properties
+            {
+                Surface = 21,
+                Translucent = true,
+            }
+        }
+    }
+
+    tileset
+    {
+        name = chairbarricade_tilted_03,
+
+        /* chairbarricade_tilted_03_0 */
+        tile
+        {
+            xy = 0x0,
+
+            box
+            {
+                translate = -291x0x-1504,
+                rotate = 0x-899802x0,
+                min = -3975x0x-4243,
+                max = 3975x4383x4243,
+            }
+
+            box
+            {
+                translate = -3940x-3x78,
+                rotate = 0x-899802x0,
+                min = -3975x0x-752,
+                max = 3975x9020x752,
+            }
+
+            box
+            {
+                translate = 233x4386x-4288,
+                rotate = 0x-899802x0,
+                min = -1204x0x-4775,
+                max = 1204x4630x4775,
+            }
+
+            box
+            {
+                translate = 4237x-3x-624,
+                rotate = 0x-899802x0,
+                min = -3975x0x-752,
+                max = 3975x9020x752,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_1 */
+        tile
+        {
+            xy = 1x0,
+
+            box
+            {
+                translate = -567x0x-304,
+                rotate = 0x0x0,
+                min = -3975x0x-4243,
+                max = 3975x4383x4243,
+            }
+
+            box
+            {
+                translate = 1034x-3x-3773,
+                rotate = 0x0x0,
+                min = -3975x0x-752,
+                max = 3975x9020x752,
+            }
+
+            box
+            {
+                translate = -2369x4386x428,
+                rotate = 0x0x0,
+                min = -947x0x-4554,
+                max = 947x4630x4554,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_2 */
+        tile
+        {
+            xy = 2x0,
+
+            box
+            {
+                translate = 232x0x234,
+                rotate = 1799854x899802x-1799854,
+                min = -4771x0x-4760,
+                max = 4771x4383x4760,
+            }
+
+            box
+            {
+                translate = 3989x-3x223,
+                rotate = 1799854x899802x-1799854,
+                min = -4751x0x-708,
+                max = 4751x7754x708,
+            }
+
+            box
+            {
+                translate = 230x4386x4244,
+                rotate = 1799854x899802x-1799854,
+                min = -757x0x-4775,
+                max = 757x4510x4775,
+            }
+
+            box
+            {
+                translate = -3776x-3x-530,
+                rotate = 1799854x899802x-1799854,
+                min = -4191x0x-752,
+                max = 4191x8894x752,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_3 */
+        tile
+        {
+            xy = 3x0,
+
+            box
+            {
+                translate = 88x0x-291,
+                rotate = -1800000x-197x-1800000,
+                min = -4453x0x-4243,
+                max = 4453x4383x4243,
+            }
+
+            box
+            {
+                translate = 1000x-3x-3452,
+                rotate = -1800000x-197x-1800000,
+                min = -3975x0x-1245,
+                max = 3975x8895x1245,
+            }
+
+            box
+            {
+                translate = 4222x4386x233,
+                rotate = -1800000x-197x-1800000,
+                min = -757x0x-4775,
+                max = 757x4510x4775,
+            }
+
+            box
+            {
+                translate = -529x-3x4238,
+                rotate = -1800000x-197x-1800000,
+                min = -4191x0x-752,
+                max = 4191x7840x752,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_4 */
+        tile
+        {
+            xy = 4x0,
+
+            box
+            {
+                translate = -291x0x-880,
+                rotate = 0x-899802x0,
+                min = -3975x0x-4243,
+                max = 3975x4383x4243,
+            }
+
+            box
+            {
+                translate = -3940x-3x704,
+                rotate = 0x-899802x0,
+                min = -3975x0x-752,
+                max = 3975x9020x752,
+            }
+
+            box
+            {
+                translate = 233x4386x-3878,
+                rotate = 0x-899802x0,
+                min = -1418x0x-4775,
+                max = 1418x4630x4775,
+            }
+
+            box
+            {
+                translate = 4237x-3x0,
+                rotate = 0x-899802x0,
+                min = -3975x0x-752,
+                max = 3975x8289x752,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_5 */
+        tile
+        {
+            xy = 5x0,
+
+            box
+            {
+                translate = -567x0x-304,
+                rotate = 0x0x0,
+                min = -3975x0x-4243,
+                max = 3975x4383x4243,
+            }
+
+            box
+            {
+                translate = 1034x-3x-3773,
+                rotate = 0x0x0,
+                min = -3975x0x-752,
+                max = 3975x9272x752,
+            }
+
+            box
+            {
+                translate = -3574x4386x428,
+                rotate = 0x0x0,
+                min = -947x0x-4554,
+                max = 947x3951x4554,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_6 */
+        tile
+        {
+            xy = 6x0,
+
+            box
+            {
+                translate = 232x0x-430,
+                rotate = 1799854x899802x-1799854,
+                min = -4106x0x-4760,
+                max = 4106x5455x4760,
+            }
+
+            box
+            {
+                translate = 4028x-3x-800,
+                rotate = 1799854x899802x-1799854,
+                min = -4344x0x-966,
+                max = 4344x8307x966,
+            }
+
+            box
+            {
+                translate = 230x4386x4244,
+                rotate = 1799854x899802x-1799854,
+                min = -757x0x-4775,
+                max = 757x5430x4775,
+            }
+
+            box
+            {
+                translate = -3776x-3x-530,
+                rotate = 1799854x899802x-1799854,
+                min = -4191x0x-752,
+                max = 4191x9616x752,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_7 */
+        tile
+        {
+            xy = 7x0,
+
+            box
+            {
+                translate = -452x0x-291,
+                rotate = -1800000x-197x-1800000,
+                min = -4070x0x-4243,
+                max = 4070x5264x4243,
+            }
+
+            box
+            {
+                translate = 1000x-3x-3441,
+                rotate = -1800000x-197x-1800000,
+                min = -3975x0x-1245,
+                max = 3975x9872x1245,
+            }
+
+            box
+            {
+                translate = 4222x4386x233,
+                rotate = -1800000x-197x-1800000,
+                min = -757x0x-4775,
+                max = 757x5478x4775,
+            }
+
+            box
+            {
+                translate = -529x-3x4238,
+                rotate = -1800000x-197x-1800000,
+                min = -4191x0x-752,
+                max = 4191x8789x752,
+            }
+
+            properties
+            {
+                Surface = 18,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_8 */
+        tile
+        {
+            xy = 0x1,
+
+            box
+            {
+                translate = 0x0x-709,
+                rotate = 0x0x0,
+                min = -5000x0x-4290,
+                max = 5000x2829x4290,
+            }
+
+            box
+            {
+                translate = -3301x0x0,
+                rotate = 0x0x0,
+                min = -1698x0x-5000,
+                max = 1698x8566x5000,
+            }
+
+            box
+            {
+                translate = 0x0x-3628,
+                rotate = 0x0x0,
+                min = -5000x0x-1371,
+                max = 5000x9123x1371,
+            }
+
+            box
+            {
+                translate = 3819x0x-1159,
+                rotate = 0x0x0,
+                min = -1180x0x-3840,
+                max = 1180x7006x3840,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_9 */
+        tile
+        {
+            xy = 1x1,
+
+            box
+            {
+                translate = -612x0x0,
+                rotate = 0x0x0,
+                min = -4387x0x-5000,
+                max = 4387x2590x5000,
+            }
+
+            box
+            {
+                translate = -3765x0x0,
+                rotate = 0x0x0,
+                min = -1234x0x-5000,
+                max = 1234x9257x5000,
+            }
+
+            box
+            {
+                translate = 0x0x-4014,
+                rotate = 0x0x0,
+                min = -5000x0x-983,
+                max = 5000x8576x983,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_10 */
+        tile
+        {
+            xy = 2x1,
+
+            box
+            {
+                translate = 0x0x631,
+                rotate = 0x0x0,
+                min = -5000x0x-4368,
+                max = 5000x4427x4368,
+            }
+
+            box
+            {
+                translate = 0x0x4217,
+                rotate = 0x0x0,
+                min = -5000x0x-782,
+                max = 5000x7896x782,
+            }
+
+            box
+            {
+                translate = 3515x0x0,
+                rotate = 0x0x0,
+                min = -1483x0x-5000,
+                max = 1483x6196x5000,
+            }
+
+            box
+            {
+                translate = -3982x4489x0,
+                rotate = 0x0x0,
+                min = -1017x0x-5000,
+                max = 1017x3338x5000,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_11 */
+        tile
+        {
+            xy = 3x1,
+
+            box
+            {
+                translate = 0x0x3410,
+                rotate = 0x0x0,
+                min = -5000x0x-1588,
+                max = 5000x6115x1588,
+            }
+
+            box
+            {
+                translate = 3642x0x0,
+                rotate = 0x0x0,
+                min = -1357x0x-5000,
+                max = 1357x7452x5000,
+            }
+
+            box
+            {
+                translate = -3192x1726x-3219,
+                rotate = 0x0x0,
+                min = -1807x0x-1780,
+                max = 1807x1047x1780,
+            }
+
+            box
+            {
+                translate = 1227x5792x-3533,
+                rotate = 0x0x0,
+                min = -3772x0x-1465,
+                max = 3772x2272x1465,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_12 */
+        tile
+        {
+            xy = 4x1,
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = -3000x200x-2000,
+                max = 3000x3800x3000,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = -4500x0x-4500,
+                max = 5000x11800x-2000,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = -4500x0x-2000,
+                max = -3000x6000x5000,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = 3000x0x-2000,
+                max = 5000x6000x5000,
+            }
+
+            box
+            {
+                translate = 0x0x-938,
+                rotate = 0x0x0,
+                min = -4500x0x-4500,
+                max = 5000x200x5000,
+            }
+
+            properties
+            {
+                Surface = 15,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_13 */
+        tile
+        {
+            xy = 5x1,
+
+            box
+            {
+                translate = -312x0x0,
+                rotate = 0x0x0,
+                min = -2000x200x-3000,
+                max = 3000x3800x3000,
+            }
+
+            box
+            {
+                translate = -312x0x0,
+                rotate = 0x0x0,
+                min = -4500x0x-4500,
+                max = -2000x11800x5000,
+            }
+
+            box
+            {
+                translate = -312x0x0,
+                rotate = 0x0x0,
+                min = -2000x0x-4500,
+                max = 5000x6000x-3000,
+            }
+
+            box
+            {
+                translate = -312x0x0,
+                rotate = 0x0x0,
+                min = -2000x0x3000,
+                max = 5000x6000x5000,
+            }
+
+            box
+            {
+                translate = -312x0x0,
+                rotate = 0x0x0,
+                min = -2000x0x-3000,
+                max = 5000x200x3000,
+            }
+
+            properties
+            {
+                Surface = 15,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_14 */
+        tile
+        {
+            xy = 6x1,
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -4500x0x-6000,
+                max = 5000x3800x5000,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -4500x3800x4500,
+                max = 5000x11800x5000,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -4500x3800x-6000,
+                max = -4000x6700x4500,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = 4500x3800x-6000,
+                max = 5000x7500x4500,
+            }
+
+            properties
+            {
+                Surface = 15,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_15 */
+        tile
+        {
+            xy = 7x1,
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -5500x0x-4500,
+                max = 5000x3800x5000,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = 4500x3800x-4500,
+                max = 5000x11800x5000,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -5500x3800x-4500,
+                max = 4500x7000x-3500,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -5500x3800x4000,
+                max = 4500x7000x5000,
+            }
+
+            properties
+            {
+                Surface = 15,
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_22 */
+        tile
+        {
+            xy = 6x2,
+
+            box
+            {
+                translate = 2x3059x1700,
+                rotate = 1799854x899802x-1799854,
+                min = -2561x0x-2764,
+                max = 2561x1199x2764,
+            }
+
+            box
+            {
+                translate = 2712x0x-792,
+                rotate = 1799854x899802x-1799854,
+                min = -295x0x-249,
+                max = 295x5677x249,
+            }
+
+            box
+            {
+                translate = 2176x0x3436,
+                rotate = 1799854x899802x-1799854,
+                min = -299x0x-326,
+                max = 299x3348x326,
+            }
+
+            box
+            {
+                translate = -2199x0x3903,
+                rotate = 1799854x899802x-1799854,
+                min = -234x0x-237,
+                max = 234x4514x237,
+            }
+
+            box
+            {
+                translate = -1098x4254x3730,
+                rotate = 1799854x899802x-1799854,
+                min = -148x0x-311,
+                max = 148x3838x311,
+            }
+
+            box
+            {
+                translate = 1166x4254x3189,
+                rotate = 1799854x899802x-1799854,
+                min = -148x0x-311,
+                max = 148x3878x311,
+            }
+
+            box
+            {
+                translate = -2579x4615x1651,
+                rotate = 1799854x899802x-1799854,
+                min = -2411x0x-237,
+                max = 2411x3137x237,
+            }
+
+            box
+            {
+                translate = -122x7637x3746,
+                rotate = 1799854x899802x-1799854,
+                min = -307x0x-2681,
+                max = 307x1829x2681,
+            }
+
+            box
+            {
+                translate = 295x4254x3729,
+                rotate = 1799854x899802x-1799854,
+                min = -148x0x-465,
+                max = 148x3838x465,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_23 */
+        tile
+        {
+            xy = 7x2,
+
+            box
+            {
+                translate = 1792x3059x-2,
+                rotate = -1800000x-197x-1800000,
+                min = -2561x0x-2764,
+                max = 2561x1199x2764,
+            }
+
+            box
+            {
+                translate = -478x0x3010,
+                rotate = -1800000x-197x-1800000,
+                min = -295x0x-249,
+                max = 295x5677x249,
+            }
+
+            box
+            {
+                translate = 3750x0x2497,
+                rotate = -1800000x-197x-1800000,
+                min = -299x0x-326,
+                max = 299x3348x326,
+            }
+
+            box
+            {
+                translate = 4056x0x-2039,
+                rotate = -1800000x-197x-1800000,
+                min = -234x0x-237,
+                max = 234x4514x237,
+            }
+
+            box
+            {
+                translate = 3482x4254x1441,
+                rotate = -1800000x-197x-1800000,
+                min = -148x0x-311,
+                max = 148x3838x311,
+            }
+
+            box
+            {
+                translate = 3938x4254x-900,
+                rotate = -1800000x-197x-1800000,
+                min = -148x0x-311,
+                max = 148x3878x311,
+            }
+
+            box
+            {
+                translate = 3646x4262x-1905,
+                rotate = -1800000x-197x-1800000,
+                min = -148x0x-240,
+                max = 148x3878x240,
+            }
+
+            box
+            {
+                translate = 2254x5759x-2013,
+                rotate = -1800000x-197x-1800000,
+                min = -2411x0x-237,
+                max = 2411x3137x237,
+            }
+
+            box
+            {
+                translate = 4296x7941x410,
+                rotate = -1800000x-197x-1800000,
+                min = -307x0x-2681,
+                max = 307x1829x2681,
+            }
+
+            box
+            {
+                translate = 3938x4254x491,
+                rotate = -1800000x-197x-1800000,
+                min = -148x0x-474,
+                max = 148x3878x474,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_24 */
+        tile
+        {
+            xy = 0x3,
+
+            box
+            {
+                translate = 0x0x-625,
+                rotate = 0x0x0,
+                min = -4500x5500x-4500,
+                max = 5000x10500x-1800,
+            }
+
+            box
+            {
+                translate = 0x0x-625,
+                rotate = 0x0x0,
+                min = -4500x0x-4500,
+                max = 5000x5500x2500,
+            }
+
+            box
+            {
+                translate = 0x0x-625,
+                rotate = 0x0x0,
+                min = -4500x5500x-1800,
+                max = -4000x7500x2500,
+            }
+
+            box
+            {
+                translate = 0x0x-625,
+                rotate = 0x0x0,
+                min = 1000x5500x-1800,
+                max = 1010x8000x2500,
+            }
+
+            box
+            {
+                translate = 0x0x-625,
+                rotate = 0x0x0,
+                min = 4900x5500x-1800,
+                max = 5000x7000x1300,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_25 */
+        tile
+        {
+            xy = 1x3,
+
+            box
+            {
+                translate = -312x0x0,
+                rotate = 0x0x0,
+                min = -4500x5500x-4500,
+                max = -2000x10500x5000,
+            }
+
+            box
+            {
+                translate = -312x0x0,
+                rotate = 0x0x0,
+                min = -4500x0x-4500,
+                max = 2500x5500x5000,
+            }
+
+            box
+            {
+                translate = -312x0x0,
+                rotate = 0x0x0,
+                min = -2000x5500x-4500,
+                max = 2500x7500x-4000,
+            }
+
+            box
+            {
+                translate = -312x0x0,
+                rotate = 0x0x0,
+                min = -2000x5500x1000,
+                max = 2500x7800x1010,
+            }
+
+            box
+            {
+                translate = -312x0x0,
+                rotate = 0x0x0,
+                min = -2000x5500x4900,
+                max = 1300x7800x5000,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_26 */
+        tile
+        {
+            xy = 2x3,
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -4500x3500x2600,
+                max = 5000x10500x5000,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -4500x0x-2500,
+                max = 5000x3500x5000,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = 4000x3500x-2500,
+                max = 5000x5100x2600,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_27 */
+        tile
+        {
+            xy = 3x3,
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = 2500x3500x-4500,
+                max = 5000x10500x5000,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -2500x0x-4500,
+                max = 5000x3500x5000,
+            }
+
+            box
+            {
+                translate = 0x0x0,
+                rotate = 0x0x0,
+                min = -2500x3500x3300,
+                max = 2500x4500x5000,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_32 */
+        tile
+        {
+            xy = 0x4,
+
+            box
+            {
+                translate = 215x3957x57,
+                rotate = -250000x0x0,
+                min = -2393x0x-2460,
+                max = 2393x1172x2460,
+            }
+
+            box
+            {
+                translate = 506x4449x-2375,
+                rotate = -250000x0x0,
+                min = -2325x0x-497,
+                max = 2325x4198x497,
+            }
+
+            box
+            {
+                translate = 2302x112x-278,
+                rotate = -250000x0x0,
+                min = -306x0x-318,
+                max = 306x3352x318,
+            }
+
+            box
+            {
+                translate = -1702x1891x3538,
+                rotate = -250000x0x0,
+                min = -237x0x-173,
+                max = 237x3347x173,
+            }
+
+            box
+            {
+                translate = 2319x1887x3528,
+                rotate = -250000x0x0,
+                min = -308x0x-184,
+                max = 308x3347x184,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_33 */
+        tile
+        {
+            xy = 1x4,
+
+            box
+            {
+                translate = 284x5119x129,
+                rotate = 0x0x250000,
+                min = -2460x0x-2393,
+                max = 2460x1172x2393,
+            }
+
+            box
+            {
+                translate = -2375x5506x329,
+                rotate = 0x0x250000,
+                min = -497x0x-2325,
+                max = 497x4198x2325,
+            }
+
+            box
+            {
+                translate = -196x1207x2185,
+                rotate = 0x0x250000,
+                min = -318x0x-306,
+                max = 318x3662x306,
+            }
+
+            box
+            {
+                translate = 3689x3018x2274,
+                rotate = 0x0x250000,
+                min = -264x0x-237,
+                max = 264x3662x237,
+            }
+
+            box
+            {
+                translate = 3823x3081x-1507,
+                rotate = 0x0x250000,
+                min = -264x0x-238,
+                max = 264x3662x238,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_34 */
+        tile
+        {
+            xy = 2x4,
+
+            box
+            {
+                translate = -1842x0x3865,
+                rotate = 0x0x0,
+                min = -324x0x-217,
+                max = 324x5056x217,
+            }
+
+            box
+            {
+                translate = 2175x0x3797,
+                rotate = 0x0x0,
+                min = -236x0x-284,
+                max = 236x5513x284,
+            }
+
+            box
+            {
+                translate = 2175x0x-170,
+                rotate = 0x0x0,
+                min = -236x0x-223,
+                max = 236x4392x223,
+            }
+
+            box
+            {
+                translate = -61x3362x1457,
+                rotate = 0x0x0,
+                min = -2492x0x-2592,
+                max = 2492x1091x2592,
+            }
+
+            box
+            {
+                translate = -1803x5165x3757,
+                rotate = 150000x0x0,
+                min = -285x0x-346,
+                max = 285x3714x346,
+            }
+
+            box
+            {
+                translate = 2227x5554x3720,
+                rotate = 150000x0x0,
+                min = -236x0x-367,
+                max = 236x3785x367,
+            }
+
+            box
+            {
+                translate = 328x6050x4129,
+                rotate = 150000x0x0,
+                min = -1842x0x-217,
+                max = 1842x2340x217,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_35 */
+        tile
+        {
+            xy = 3x4,
+
+            box
+            {
+                translate = 1298x3343x-77,
+                rotate = 1799854x899802x-1799854,
+                min = -2393x0x-2640,
+                max = 2393x1172x2640,
+            }
+
+            box
+            {
+                translate = 3943x4521x-88,
+                rotate = 1799854x899802x-1799854,
+                min = -2398x0x-578,
+                max = 2398x4198x578,
+            }
+
+            box
+            {
+                translate = 3628x0x2006,
+                rotate = -1800000x-197x-1800000,
+                min = -318x0x-306,
+                max = 318x3352x306,
+            }
+
+            box
+            {
+                translate = 3404x0x-2229,
+                rotate = -1800000x-197x-1800000,
+                min = -232x0x-236,
+                max = 232x3347x236,
+            }
+
+            box
+            {
+                translate = -285x0x1998,
+                rotate = -1800000x-197x-1800000,
+                min = -249x0x-308,
+                max = 249x3347x308,
+            }
+
+            properties
+            {
+                Translucent = true,
+            }
+        }
+
+        /* chairbarricade_tilted_03_36 */
+        tile
+        {
+            xy = 4x4,
+
+            box
+            {
+                translate = 78x3604x-1002,
+                rotate = -250000x0x0,
+                min = -1887x0x-315,
+                max = 1887x7838x315,
+            }
+
+            properties
+            {}
+        }
+
+        /* chairbarricade_tilted_03_37 */
+        tile
+        {
+            xy = 5x4,
+
+            box
+            {
+                translate = -1002x3635x-336,
+                rotate = 0x0x250000,
+                min = -315x0x-1887,
+                max = 315x7838x1887,
+            }
+
+            properties
+            {}
+        }
+
+        /* chairbarricade_tilted_03_38 */
+        tile
+        {
+            xy = 6x4,
+
+            box
+            {
+                translate = 78x3567x2267,
+                rotate = 150000x0x0,
+                min = -1887x0x-315,
+                max = 1887x7838x315,
+            }
+
+            properties
+            {}
+        }
+
+        /* chairbarricade_tilted_03_39 */
+        tile
+        {
+            xy = 7x4,
+
+            box
+            {
+                translate = 2267x3725x732,
+                rotate = 0x0x-150000,
+                min = -315x0x-1887,
+                max = 315x7838x1887,
+            }
+
+            properties
+            {}
+        }
+
+        /* chairbarricade_tilted_03_40 */
+        tile
+        {
+            xy = 0x5,
+
+            box
+            {
+                translate = -671x3255x-1871,
+                rotate = 0x-899802x0,
+                min = -2121x0x-2200,
+                max = 2121x1410x2200,
+            }
+
+            box
+            {
+                translate = -824x2069x1167,
+                rotate = 0x-899802x0,
+                min = -421x0x-2200,
+                max = 421x794x2200,
+            }
+
+            box
+            {
+                translate = -3536x2959x-2851,
+                rotate = 0x-899802x0,
+                min = -1682x0x-432,
+                max = 1682x2783x432,
+            }
+
+            box
+            {
+                translate = 1124x3091x-2330,
+                rotate = 0x-899802x0,
+                min = -1682x0x-432,
+                max = 1682x2783x432,
+            }
+
+            box
+            {
+                translate = -734x5220x-4335,
+                rotate = 0x-899802x0,
+                min = -534x0x-2200,
+                max = 534x3857x2200,
+            }
+
+            box
+            {
+                translate = -2098x2441x981,
+                rotate = -265650x-900000x265651,
+                min = -235x0x-221,
+                max = 235x1237x221,
+            }
+
+            box
+            {
+                translate = 448x2441x981,
+                rotate = -265650x-900000x265651,
+                min = -235x0x-221,
+                max = 235x1237x221,
+            }
+
+            properties
+            {}
+        }
+
+        /* chairbarricade_tilted_03_41 */
+        tile
+        {
+            xy = 1x5,
+
+            box
+            {
+                translate = -2184x3255x-202,
+                rotate = 0x0x0,
+                min = -2121x0x-2200,
+                max = 2121x1410x2200,
+            }
+
+            box
+            {
+                translate = 938x1965x-202,
+                rotate = 0x0x0,
+                min = -421x0x-2200,
+                max = 421x794x2200,
+            }
+
+            box
+            {
+                translate = -2624x2959x1311,
+                rotate = 0x0x0,
+                min = -1682x0x-432,
+                max = 1682x2783x432,
+            }
+
+            box
+            {
+                translate = -2624x2959x-2804,
+                rotate = 0x0x0,
+                min = -1682x0x-432,
+                max = 1682x2783x432,
+            }
+
+            box
+            {
+                translate = -4384x5220x-202,
+                rotate = 0x0x0,
+                min = -534x0x-2200,
+                max = 534x3857x2200,
+            }
+
+            box
+            {
+                translate = 668x2441x896,
+                rotate = 0x0x462904,
+                min = -235x0x-221,
+                max = 235x1237x221,
+            }
+
+            box
+            {
+                translate = 668x2441x-1557,
+                rotate = 0x0x462904,
+                min = -235x0x-221,
+                max = 235x1237x221,
+            }
+
+            properties
+            {}
+        }
+
+        /* chairbarricade_tilted_03_42 */
+        tile
+        {
+            xy = 2x5,
+
+            box
+            {
+                translate = -17x3255x2246,
+                rotate = 1799855x899802x-1799855,
+                min = -2121x0x-2200,
+                max = 2121x1410x2200,
+            }
+
+            box
+            {
+                translate = 196x1965x-226,
+                rotate = 1799855x899802x-1799855,
+                min = -421x0x-2200,
+                max = 421x794x2200,
+            }
+
+            box
+            {
+                translate = 1962x3814x2210,
+                rotate = 1799855x899802x-1799855,
+                min = -1682x0x-432,
+                max = 1682x2783x432,
+            }
+
+            box
+            {
+                translate = -1900x2959x2530,
+                rotate = 1799855x899802x-1799855,
+                min = -1682x0x-432,
+                max = 1682x2783x432,
+            }
+
+            box
+            {
+                translate = -544x5220x3808,
+                rotate = 1799855x899802x-1799855,
+                min = -534x0x-2200,
+                max = 534x3857x2200,
+            }
+
+            box
+            {
+                translate = 1579x2258x140,
+                rotate = -29x899657x551142,
+                min = -235x0x-221,
+                max = 235x1237x221,
+            }
+
+            box
+            {
+                translate = -1485x2155x172,
+                rotate = 900000x900000x-450000,
+                min = -235x0x-221,
+                max = 235x1237x221,
+            }
+
+            properties
+            {}
+        }
+
+        /* chairbarricade_tilted_03_43 */
+        tile
+        {
+            xy = 3x5,
+
+            box
+            {
+                translate = 1309x3255x-242,
+                rotate = -1800000x-198x-1800000,
+                min = -2121x0x-2200,
+                max = 2121x1410x2200,
+            }
+
+            box
+            {
+                translate = -931x1965x263,
+                rotate = -1800000x-198x-1800000,
+                min = -421x0x-2200,
+                max = 421x794x2200,
+            }
+
+            box
+            {
+                translate = 1786x2959x-1962,
+                rotate = -1800000x-198x-1800000,
+                min = -1682x0x-432,
+                max = 1682x2783x432,
+            }
+
+            box
+            {
+                translate = 702x2959x1127,
+                rotate = -1800000x-198x-1800000,
+                min = -1682x0x-432,
+                max = 1682x2783x432,
+            }
+
+            box
+            {
+                translate = 3250x5220x-534,
+                rotate = -1800000x-198x-1800000,
+                min = -534x0x-2200,
+                max = 534x3857x2200,
+            }
+
+            box
+            {
+                translate = -981x2441x-896,
+                rotate = -1800000x0x-1268699,
+                min = -235x0x-221,
+                max = 235x1237x221,
+            }
+
+            box
+            {
+                translate = -766x2155x1485,
+                rotate = -1800000x0x-1268699,
+                min = -235x0x-221,
+                max = 235x1237x221,
+            }
+
+            properties
+            {}
+        }
+
+        /* chairbarricade_tilted_03_44 */
+        tile
+        {
+            xy = 4x5,
+
+            box
+            {
+                translate = 83x4574x-2244,
+                rotate = -250000x0x0,
+                min = -1711x0x-773,
+                max = 1711x3917x773,
+            }
+
+            properties
+            {}
+        }
+
+        /* chairbarricade_tilted_03_45 */
+        tile
+        {
+            xy = 5x5,
+
+            box
+            {
+                translate = -2244x4676x311,
+                rotate = 0x0x250000,
+                min = -773x0x-2306,
+                max = 773x3917x2306,
+            }
+
+            properties
+            {}
+        }
+
+        /* chairbarricade_tilted_03_46 */
+        tile
+        {
+            xy = 6x5,
+
+            box
+            {
+                translate = -51x5144x2840,
+                rotate = 150000x0x0,
+                min = -2306x0x-773,
+                max = 2306x3917x773,
+            }
+
+            properties
+            {}
+        }
+
+        /* chairbarricade_tilted_03_47 */
+        tile
+        {
+            xy = 7x5,
+
+            box
+            {
+                translate = 2840x5073x-131,
+                rotate = 0x0x-150000,
+                min = -773x0x-2167,
+                max = 773x3917x2167,
+            }
+
+            properties
+            {}
         }
     }
 }

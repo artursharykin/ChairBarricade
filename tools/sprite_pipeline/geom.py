@@ -16,14 +16,15 @@ def norm_yaw(bx):
     mn, mx = bx['mn'].copy(), bx['mx'].copy()
     if q: mn[[0,2]], mx[[0,2]] = mn[[2,0]].copy(), mx[[2,0]].copy()
     return dict(t=bx['t'], mn=mn, mx=mx)
-def tilt_boxes(boxes, door, theta, gap=0.46):
+def tilt_boxes(boxes, door, theta, gap=0.46, pivot=None):
     # geometry axes: X = PZ x (east), Y = up, Z = PZ y (south); 1 tile = 10000
     ax = {'N': ('Z', -1), 'S': ('Z', 1), 'W': ('X', -1), 'E': ('X', 1)}[door]
     nb = [norm_yaw(b) for b in boxes]; assert all(nb), 'non-yaw rotation present'
     k = 2 if ax[0] == 'Z' else 0; sgn = ax[1]
     corners = lambda b: np.array([[b['t'][0]+x, b['t'][1]+y, b['t'][2]+z] for x in (b['mn'][0], b['mx'][0]) for y in (b['mn'][1], b['mx'][1]) for z in (b['mn'][2], b['mx'][2])])
     legs = [b for b in nb if b['t'][1] < 100]
-    pivot = max(sgn*(b['t'][k] + (b['mx'][k] if sgn > 0 else b['mn'][k])) for b in legs) * sgn   # door-side face of back legs
+    if pivot is None:
+        pivot = max(sgn*(b['t'][k] + (b['mx'][k] if sgn > 0 else b['mn'][k])) for b in legs) * sgn   # door-side face of back legs
     t = math.radians(theta) * sgn
     def rot(p):  # tilt top toward the door about the pivot line on the floor
         d = p[k] - pivot; q = p.copy(); q[k] = pivot + d*math.cos(t) + p[1]*math.sin(t); q[1] = -d*math.sin(t) + p[1]*math.cos(t); return q
@@ -47,3 +48,12 @@ def emit(name, xy, boxes, props):
         s += f"                min = {b['mn'][0]}x{b['mn'][1]}x{b['mn'][2]},\n                max = {b['mx'][0]}x{b['mx'][1]}x{b['mx'][2]},\n            }}\n\n"
     s += '            properties\n            {' + props + '}\n        }\n'
     return s
+
+def shift_boxes(boxes, door, s_units):
+    """Flush placement: move boxes toward the door by s_units (1 tile = 10000), rotations untouched."""
+    k = 2 if door in ('N', 'S') else 0; sgn = 1 if door in ('S', 'E') else -1
+    out = []
+    for b in boxes:
+        t = b['t'].copy(); t[k] += sgn * s_units
+        out.append(dict(t=t.round().astype(int), r=[int(v) for v in b['r']], mn=b['mn'].astype(int), mx=b['mx'].astype(int)))
+    return out
